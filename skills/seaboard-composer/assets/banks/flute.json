@@ -1,0 +1,232 @@
+{
+  "samples": [
+    {
+      "file": "flute/A4-1.flac",
+      "root": "A4",
+      "hz": 440.0,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/A4-3.flac",
+      "root": "A4",
+      "hz": 440.0,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/A5-1.flac",
+      "root": "A5",
+      "hz": 880.0,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/A5-3.flac",
+      "root": "A5",
+      "hz": 880.0,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/A6-1.flac",
+      "root": "A6",
+      "hz": 1760.0,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/A6-3.flac",
+      "root": "A6",
+      "hz": 1760.0,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/C4-1.flac",
+      "root": "C4",
+      "hz": 261.0218,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/C4-3.flac",
+      "root": "C4",
+      "hz": 261.3235,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/C5-1.flac",
+      "root": "C5",
+      "hz": 523.2511,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/C5-3.flac",
+      "root": "C5",
+      "hz": 523.2511,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/C6-1.flac",
+      "root": "C6",
+      "hz": 1046.5023,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/C6-3.flac",
+      "root": "C6",
+      "hz": 1046.5023,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/C7-1.flac",
+      "root": "C7",
+      "hz": 2093.0045,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 1
+    },
+    {
+      "file": "flute/E4-1.flac",
+      "root": "E4",
+      "hz": 329.0569,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/E4-3.flac",
+      "root": "E4",
+      "hz": 329.6276,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/E5-1.flac",
+      "root": "E5",
+      "hz": 659.2551,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/E5-3.flac",
+      "root": "E5",
+      "hz": 659.2551,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "flute/E6-1.flac",
+      "root": "E6",
+      "hz": 1318.5102,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "flute/E6-3.flac",
+      "root": "E6",
+      "hz": 1318.5102,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    }
+  ]
+}

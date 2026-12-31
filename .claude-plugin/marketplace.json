@@ -1,0 +1,16 @@
+{
+  "name": "pedbip-seaboard",
+  "owner": {
+    "name": "Pedbip"
+  },
+  "plugins": [
+    {
+      "name": "seaboard-composer",
+      "source": "./",
+      "description": "Compose and edit polyphonic Seaboard gestures with Python. Render WAV, MP3 and MPE MIDI."
+    }
+  ],
+  "metadata": {
+    "description": "Install Seaboard Composer with its synthesis engine, examples and CC0 instrument banks."
+  }
+}

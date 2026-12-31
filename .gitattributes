@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mp3 binary
+*.mid binary
+*.wav binary
+*.html -diff
+*.flac binary
+*.raw binary

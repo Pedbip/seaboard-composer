@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seaboard Composer • Estúdio de toque</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101315;color:#f2f2ef;font:16px/1.45 system-ui,sans-serif;--a:#8ee7d6;--muted:#a2afb4;color-scheme:dark}
+main{max-width:1100px;margin:auto;padding:36px 28px 60px}header,.line,.settings,.tools,.controls{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{border-bottom:1px solid #394044;padding-bottom:21px}h1,h2,p{margin:0}h1{font-weight:540;letter-spacing:-2px;font-size:clamp(28px,5vw,50px)}h2{font-size:22px;letter-spacing:-.6px;font-weight:550}
+small,.tag,output,footer{color:var(--muted);font-size:13px}.tag{font:12px monospace;text-transform:uppercase;letter-spacing:1.8px;color:var(--a)}
+button,select{font:inherit;color:inherit;background:#242a2d;border:1px solid #434c51;padding:10px 15px;border-radius:9px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:var(--a)}button:disabled{opacity:.45;cursor:default}button.active,.primary{background:var(--a);border-color:var(--a);color:#0a302c;font-weight:600}select{width:100%}
+.settings{margin:24px 0 16px}.settings label{flex:1;min-width:190px}.settings label:first-child{flex:1.5}label{color:#bcc7c9;font-size:13px}label select{display:block;color:white;margin-top:6px;font-size:16px}
+.deck{background:#1c2124;border:1px solid #394044;border-radius:17px;padding:19px}.deck .line{margin-bottom:14px}
+#board{display:flex;height:202px;border-radius:9px;overflow:hidden;position:relative;background:black;touch-action:none;user-select:none;box-shadow:inset 0 2px 10px black}
+.key{flex:1;min-width:0;position:relative;background:linear-gradient(to right,#111416,#262a2d 40%,#32363a 55%,#101214);margin:22px 0;border-radius:45% 45% 38% 38% / 19% 19% 13% 13%}
+.key.black{background:linear-gradient(90deg,#080a0b,#17191b 45%,#202225 62%,#080a0b);height:57%;top:-3%}
+.key.black:after{content:"";position:absolute;top:22%;left:37%;width:26%;height:52%;border-radius:8px;background:#c5cdce}.key span{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);color:#c4c7c8;font:10px monospace}
+.dot{position:absolute;width:36px;height:36px;border-radius:50%;background:#a8ffed88;border:2px solid var(--a);box-shadow:0 0 24px #86ffd490;transform:translate(-50%,-50%);pointer-events:none}
+.controls{padding:16px 0;gap:22px}.controls label{flex:1;min-width:85px}input{width:100%;accent-color:var(--a);margin:8px 0 0}.tools{justify-content:flex-start;gap:8px}.tools button{font-size:14px}#save{margin-left:auto}
+p{color:#bac5c9;font-size:14px;margin-top:14px}section{margin-top:32px}.listen{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:16px}.clip{border:1px solid #394044;padding:17px;border-radius:14px;display:flex;flex-direction:column;gap:10px}.clip b{font-size:17px;font-weight:520}.clip audio{width:100%;height:40px}footer{margin-top:24px}a{color:var(--a)}[hidden]{display:none!important}
+@media(max-width:680px){main{padding:22px 14px}.deck{padding:12px}.listen{grid-template-columns:1fr}.settings{gap:10px}.controls{gap:12px}.tools button{padding:9px 10px}#board{height:168px}#save{margin:0}.line{gap:7px}.settings label{min-width:135px}.settings label:first-child{min-width:100%}}
+#results{max-height:580px;overflow:auto}#results article{border-top:1px solid #384348;padding:13px 2px;display:grid;grid-template-columns:minmax(130px,1fr) 2fr auto;gap:16px;align-items:center}#results small{display:block;margin-top:4px}#results p{margin:0}#results a{font-size:13px}#results button{font-size:13px}#search{padding:12px;background:#1c2124;border:1px solid #434c51;border-radius:8px;color:white;font:inherit;margin:6px 0 0}summary{cursor:pointer;color:var(--a);padding:10px 0}#atm{border-top:1px solid #394044;margin:4px 0 14px}#atm .controls{padding:2px 0 12px;gap:12px}.tools a{font-size:14px;text-decoration:none}.tools a:hover{text-decoration:underline}#airClip{margin-top:12px}#results article b{overflow-wrap:anywhere}
+@media(max-width:640px){#results article{grid-template-columns:1fr auto;gap:6px}#results article p{grid-column:1/-1;grid-row:2}#atm label{min-width:26%}}
+audio[hidden]{display:none} #gestos .clip{margin-top:14px} #jumpAB{gap:6px} #jumpAB button{font-size:13px;padding:8px 10px}
+</style>
+<main>
+<header><div><div class="tag">Estúdio de toque &nbsp; / &nbsp; 1.3</div><h1>Seaboard Composer</h1></div><div class="tools"><a href="#catalog">Catálogo ↓</a><button id="demo" class="primary">▶ &nbsp; Maré de vidro</button></div></header>
+<div class="settings"><label>Modelo<select id="model"></select></label><label>Timbre<select id="sound"></select></label><label>Oitava<select id="oct"></select></label></div>
+<div class="deck"><div class="line"><span class="tag" id="info"></span><output id="read">Toque para começar</output></div>
+<div id="board" aria-label="Superfície de toque polifônica"></div>
+<div class="controls">
+<label>Strike<input type="range" id="strike" value="73"></label><label>Press<input type="range" id="press" value="55"></label>
+<label>Glide<input type="range" id="glide" value="100"></label><label id="slideBox">Slide<input type="range" id="slide" value="100"></label><label>Lift<input type="range" id="lift" value="45"></label>
+</div>
+<details id="atm"><summary>Airwave · seis dimensões de ar</summary>
+<div class="controls" id="airKnobs"></div>
+<small>Os gestos são gravados nos controles da mão direita e no Grasp combinado. Toque enquanto ajusta os controles. O áudio completo usa as curvas na renderização em Python.</small></details>
+<div class="tools"><button id="rec">● &nbsp; Gravar</button><button id="clear">Limpar</button><small id="count">0 notas</small><button id="save" disabled>Baixar JSON ↓</button></div>
+</div>
+<p>Arraste na horizontal para mudar a altura e na vertical para abrir o timbre. Use vários dedos para tocar acordes. A pressão vem da caneta ou do toque quando disponível. Com o mouse, use o controle Press. O GRAND tem quatro dimensões e dispensa o Slide.</p>
+<section><div class="line"><h2 id="title">Ouvir o timbre</h2><span class="tag">Renderização em Python</span></div>
+<div class="listen"><div class="clip"><b>Síntese local</b><audio id="synth" controls preload="metadata"></audio></div>
+<div class="clip" id="bankBox"><b>Gravação • VSCO 2 CE</b><audio id="bank" controls preload="metadata"></audio></div></div>
+<p>Os exemplos usam a mesma frase com dois dedos em direções opostas. Para comparar síntese e gravações, escolha violino, violoncelo, flauta, clarinete, trompete, sax tenor, guitarra archtop ou baixo elétrico. A superfície acima usa uma síntese leve do navegador. Exporte a gravação para ouvir a versão completa no Composer.</p></section>
+<section id="gestos">
+<div class="line"><h2>O mesmo toque, dois timbres</h2><span class="tag">23 notas · 26 s · −18 LUFS</span></div>
+<p>Alterne entre A e B no mesmo instante da execução. Os dois áudios usam a mesma partitura MPE, com síntese local. Escolha um trecho para começar.</p>
+<div class="clip">
+<div class="tools" id="switchAB"><button id="before" aria-pressed="false">A · Clássico</button><button class="primary" id="after" aria-pressed="true">B · Expressivo</button></div>
+<audio id="oldTake" controls hidden aria-label="Versão clássica" preload="metadata" src="data:audio/mpeg;base64,__BEFORE__"></audio>
+<audio id="newTake" controls aria-label="Versão expressiva" preload="metadata" src="data:audio/mpeg;base64,__AFTER__"></audio>
+<div class="tools" id="jumpAB"></div>
+<small>As descrições das demonstrações do <a href="https://www.youtube.com/watch?v=jktUwzxoXaI">BLOCK M</a> e do <a href="https://www.youtube.com/watch?v=mPeWdxrCsLg&amp;t=300s">RISE 2</a> orientaram os gestos. Os sons e a execução foram criados no Composer.</small>
+</div></section>
+<section><div class="line"><h2>Correntes de ar</h2><span class="tag">Airwave + BLOCKS + GRAND</span></div>
+<div class="clip" id="airClip"><audio id="airDemo" controls preload="metadata" src="data:audio/mpeg;base64,__AIRMP3__"></audio><small>Seaboard M duplo com gestos de ar, arpejo em duas camadas, bateria de Lightpad e mudança de banco no GRAND.</small></div></section>
+<section id="catalog"><div class="line"><h2>Catálogo Seaboard</h2><span class="tag" id="total"></span></div>
+<p>Filtre por teclado, recurso ou acessório. A indicação “Gestos” identifica controles com equivalentes no Composer. Itens físicos e produtos externos dependem de equipamento ou licença. Os pacotes de som aparecem para consulta.</p>
+<div class="settings"><label>Buscar<input id="search" type="search" placeholder="Airwave, pedal, Equator2…"></label><label>Grupo<select id="group"><option value="">Todos os grupos</option></select></label><label>Compatibilidade<select id="compat"><option value="">Todos os teclados</option></select></label></div>
+<div id="results"></div></section><footer>Projeto independente • Arquivo offline • <a href="https://roli.com/us/manuals/dashboard">Manual da ROLI</a> · <a href="https://versilian-studios.com/vsco-community/">VSCO 2 CE</a> · <a href="https://github.com/sgossner/VCSL">VCSL</a> · <a href="https://github.com/sfzinstruments/karoryfer.shinyguitar">Shinyguitar</a> · <a href="https://github.com/sfzinstruments/karoryfer.growlybass">Growlybass</a> · Amostras CC0</footer>
+</main>
+<script>
+const models=__MODELS__,sounds=__SOUNDS__;
+const $=id=>document.getElementById(id), val=id=>Number($(id).value)/100;
+const catalog=__CATALOG__;
+const board=$('board'),model=$('model'),sound=$('sound'),oct=$('oct'),touch=new Map();
+const labels=['Cordas de seda','Violoncelo','Violino','Flauta','Clarinete','Trompete','Coro','Maré','Piano elétrico','Piano de feltro','Vidro','Kalimba','Dedilhado','Brasa','Subgrave','Teremim','Sax tenor','Guitarra archtop','Baixo elétrico','Acordeão'];
+const baseModels=Object.entries(models);
+for(const r of catalog){
+ if(!r.rig||models[r.id])continue;
+ const [,n,l,f]=models[r.rig],u=r.units||1;
+ models[r.id]=[r.name,n*u,Math.max(0,l-12*(u-1)),f];
+}
+Object.entries(models).forEach(([k,v])=>model.add(new Option(v[0],k)));
+const airKeys={raiseR:'Raise',tiltR:'Tilt',glideR:'Glide',slideR:'Slide',flexR:'Flex',grasp:'Grasp'};
+for(const [k,v] of Object.entries(airKeys)){
+ const label=document.createElement('label'),slider=document.createElement('input');
+ label.textContent=v;slider.id='air'+k;slider.type='range';slider.value=0;
+ label.append(slider);$('airKnobs').append(label);
+ slider.oninput=()=>{
+  if(record&&!cfg.air)cfg.air=Object.fromEntries(Object.keys(airKeys).map(axis=>[axis,[[0,0]]]));
+  if(record&&cfg.air){
+   const at=(performance.now()-start)/1000,lane=cfg.air[k];
+   if(at>lane.at(-1)[0])lane.push([at,val(slider.id)]);
+   else lane.at(-1)[1]=val(slider.id);
+  }
+ };
+}
+Object.keys(sounds).forEach((k,i)=>sound.add(new Option(labels[i],k)));
+model.value='rise-2';
+for(let i=-4;i<=4;i++)oct.add(new Option((i>0?'+':'')+i,i));oct.value=0;
+let ctx,record=false,start=0,notes=[],cfg;
+const demo=new Audio('data:audio/mpeg;base64,__DEMO__');
+demo.onplay=()=>$('demo').textContent='Ⅱ  Pausar';
+demo.onpause=()=>$('demo').textContent='▶  Maré de vidro';
+$('demo').onclick=()=>demo.paused?demo.play():demo.pause();
+const takes=[$('oldTake'),$('newTake')], selectors=[$('before'),$('after')];
+let activeTake=takes[1];
+const players=[$('synth'),$('bank'),demo,$('airDemo'),...takes];
+selectors.forEach((button,i)=>button.onclick=()=>{
+ if(activeTake===takes[i]) return;
+ const point=activeTake.ended?0:activeTake.currentTime, playing=!activeTake.paused;
+ activeTake.pause();
+ activeTake=takes[i];
+ takes.forEach((audio,j)=>{
+   audio.hidden=i!==j;
+   selectors[j].classList.toggle('primary',i===j);
+   selectors[j].setAttribute('aria-pressed',String(i===j));
+ });
+ activeTake.currentTime=point;
+ if(playing) activeTake.play();
+});
+['Ataque','Pulso','Cordas → metais','Pressão e glissando','Soltura','Piano elétrico'].forEach((label,i)=>{
+ const jump=document.createElement('button');
+ jump.textContent='0:'+String(i*4).padStart(2,'0')+' · '+label;
+ jump.onclick=()=>{activeTake.currentTime=i*4; activeTake.play()};
+ $('jumpAB').append(jump);
+});
+players.forEach(a=>a.addEventListener('play',()=>players.forEach(b=>{if(a!==b)b.pause()})));
+function refresh(){
+ const [name,n,left,family]=models[model.value],sample=sounds[sound.value];
+ board.replaceChildren();
+ for(let i=0;i<n;i++){
+  const k=document.createElement('div'),num=left+i;
+  k.className='key'+([1,3,6,8,10].includes(num%12)?' black':'');
+  if(num%12===0)k.innerHTML='<span>C'+(Math.floor(num/12)-1+Number(oct.value))+'</span>';
+  board.append(k);
+ }
+ $('info').textContent=n+' teclas  /  '+(family==='grand'?'4D':'5D');
+ $('slideBox').hidden=family==='grand';
+ $('atm').hidden=family==='grand';
+ $('atm').open=model.value.includes('airwave');
+ Object.keys(airKeys).forEach(k=>$('air'+k).value=0);
+ $('title').textContent=sound.selectedOptions[0].text;
+ $('synth').src='data:audio/mpeg;base64,'+sample.demo;
+ $('bankBox').hidden=!sample.bank;
+ $('bankBox').querySelector('b').textContent='Gravação • '+({tenor:'VCSL',archtop:'Shinyguitar',jbass:'Growlybass'}[sound.value]||'VSCO 2 CE');
+ $('bank').pause();
+ if(sample.bank)$('bank').src='data:audio/mpeg;base64,'+sample.bank;
+ for(const opt of oct.options)opt.disabled=left+12*Number(opt.value)<0||left+n+12*Number(opt.value)>128;
+}
+model.onchange=()=>{oct.value=0;refresh()};sound.onchange=oct.onchange=refresh;refresh();
+function pos(e){
+ const b=board.getBoundingClientRect(),[,n,left,f]=models[model.value];
+ const x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width)),y=Math.min(1,Math.max(0,(e.clientY-b.top)/b.height));
+ return {x,y,p:left+Math.min(n-1,Math.max(0,x*n-.5)),s:f==='grand'?.5:.5+(.5-y)*val('slide'),a:e.pointerType!=='mouse'&&e.pressure>0&&e.pressure!==.5?e.pressure:val('press')};
+}
+board.onpointerdown=e=>{
+ if(touch.size>=15)return;
+ players.forEach(a=>a.pause());ctx??=new AudioContext();ctx.resume();
+ const q=pos(e),p=Math.round(q.p),osc=ctx.createOscillator(),gain=ctx.createGain(),filter=ctx.createBiquadFilter(),dot=document.createElement('div'),t=ctx.currentTime;
+ const patch=sounds[sound.value],w=new Float32Array([0,...patch.partials]);
+ osc.setPeriodicWave(ctx.createPeriodicWave(new Float32Array(w.length),w));
+ gain.gain.value=0;filter.type='lowpass';osc.connect(filter).connect(gain).connect(ctx.destination);osc.start();
+ dot.className='dot';board.append(dot);board.setPointerCapture(e.pointerId);
+ touch.set(e.pointerId,{osc,gain,filter,dot,p,origin:q.p,t,at:performance.now(),points:[],strike:val('strike'),record});
+ move(e,true);
+};
+function move(e,first=false){
+ const r=touch.get(e.pointerId);if(!r)return;
+ const q=pos(e),[,n,left]=models[model.value],t=ctx.currentTime;
+ const bend=Math.min(left+n-1-r.p,Math.max(left-r.p,(q.p-r.origin)*val('glide')));
+ r.osc.frequency.setTargetAtTime(440*2**((r.p+12*Number(oct.value)+bend-69)/12),t,.009);
+ r.filter.frequency.setTargetAtTime(350+10000*q.s*q.s,t,.018);
+ r.gain.gain.setTargetAtTime(.16*r.strike*(.1+.9*q.a),t,first?sounds[sound.value].attack*.36:.025);
+ r.dot.style.left=q.x*100+'%';r.dot.style.top=q.y*100+'%';
+ const ms=first?0:performance.now()-r.at;
+ if(!r.points.length||ms>r.points.at(-1)[0])r.points.push([ms,bend,q.a,q.s]);
+ $('read').textContent=(r.p+12*Number(oct.value)+bend).toFixed(2)+' MIDI  ·  Press '+q.a.toFixed(2)+'  ·  '+touch.size+(touch.size===1?' toque':' toques');
+}
+board.onpointermove=e=>move(e);
+function finish(id){
+ const r=touch.get(id);if(!r)return;
+ const t=ctx.currentTime,rel=sounds[sound.value].release*(1.6-1.2*val('lift'));
+ r.gain.gain.setTargetAtTime(0,t,rel*.2);r.osc.stop(t+rel*2);
+ r.dot.remove();touch.delete(id);
+ if(r.record){
+  const ms=Math.max(40,performance.now()-r.at),lane=i=>r.points.map(v=>[v[0]/ms,v[i]]);
+  const n={at:(r.at-start)/1000,note:r.p,dur:ms/1000,strike:r.strike,glide:lane(1),press:lane(2),lift:val('lift')};
+  if(models[cfg.model][3]!=='grand')n.slide=lane(3);
+  notes.push(n);
+ }
+ $('read').textContent=touch.size?touch.size+(touch.size===1?' toque':' toques'):'Pronto';update();
+}
+board.onpointerup=board.onpointercancel=board.onlostpointercapture=e=>finish(e.pointerId);
+function update(){
+ $('count').textContent=notes.length+(notes.length===1?' nota':' notas');$('save').disabled=!notes.length||record;
+ $('rec').classList.toggle('active',record);$('rec').textContent=record?'■  Parar':(notes.length?'●  Nova gravação':'●  Gravar');
+ for(const el of [model,sound,oct,$('clear')])el.disabled=record||touch.size>0;
+}
+board.addEventListener('pointerdown',update);
+window.onblur=()=>Array.from(touch.keys()).forEach(finish);
+$('rec').onclick=()=>{
+ Array.from(touch.keys()).forEach(finish);
+ if(!record){
+  notes=[];cfg={model:model.value,tone:sound.value,octave:Number(oct.value),bpm:60,bend:96,semitoneLegato:false};
+  if(!$('atm').hidden&&($('atm').open||Object.keys(airKeys).some(k=>val('air'+k)>0))){
+    cfg.air=Object.fromEntries(Object.keys(airKeys).map(k=>[k,[[0,val('air'+k)]]]));
+  }
+  start=performance.now();
+ }
+ record=!record;update();
+};
+$('clear').onclick=()=>{notes=[];update()};
+$('save').onclick=()=>{
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...cfg,notes},null,2)],{type:'application/json'}));
+ a.download='toque-seaboard.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+};
+const filter=$('group'),compat=$('compat'),search=$('search'),list=$('results');
+for(const group of new Set(catalog.map(r=>r.group)))filter.add(new Option(group,group));
+for(const [key,[name]] of baseModels)compat.add(new Option(name,key));
+const tidy=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replaceAll('×','x');
+function display(){
+ const q=tidy(search.value.trim());list.replaceChildren();
+ for(const r of catalog){
+  if(filter.value&&r.group!==filter.value||compat.value&&!r.models.includes(compat.value)||!tidy([r.id,r.name,r.group,r.detail,r.mode].join(' ')).includes(q))continue;
+  const row=document.createElement('article'),name=document.createElement('div'),title=document.createElement('b'),info=document.createElement('small'),detail=document.createElement('p'),src=document.createElement('a'),right=document.createElement('div');
+  title.textContent=r.name;info.textContent=r.group+' · '+r.mode;name.append(title,info);
+  detail.textContent=r.detail+' ';src.textContent='Fonte ↗';src.href=r.source;src.rel='noopener noreferrer';src.target='_blank';detail.append(src);
+  const id=document.createElement('small');id.textContent=r.id;detail.append(id);
+  if(r.rig){
+   const choose=document.createElement('button');choose.textContent='Tocar ↑';
+   choose.onclick=()=>{if(record||touch.size){choose.textContent='Pare a gravação';return}model.value=r.id;model.onchange();model.scrollIntoView({behavior:'smooth'});};
+   right.append(choose);
+  }
+  row.append(name,detail,right);list.append(row);
+ }
+ $('total').textContent=list.children.length+' de '+catalog.length+' itens';
+ if(!list.children.length)list.textContent='Nenhum resultado com estes filtros.';
+}
+search.oninput=filter.onchange=compat.onchange=display;display();
+</script></html>

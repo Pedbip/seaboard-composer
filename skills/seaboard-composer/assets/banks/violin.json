@@ -1,0 +1,364 @@
+{
+  "samples": [
+    {
+      "file": "violin/A3-3.flac",
+      "root": "A3",
+      "hz": 219.6191,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/A3-1.flac",
+      "root": "A3",
+      "hz": 220.3816,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/A4-3.flac",
+      "root": "A4",
+      "hz": 445.6271,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/A4-1.flac",
+      "root": "A4",
+      "hz": 438.4777,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/A5-3.flac",
+      "root": "A5",
+      "hz": 876.449,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/A5-1.flac",
+      "root": "A5",
+      "hz": 877.4621,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/A6-3.flac",
+      "root": "A6",
+      "hz": 1769.1734,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/A6-1.flac",
+      "root": "A6",
+      "hz": 1751.8858,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/C4-3.flac",
+      "root": "C4",
+      "hz": 260.8711,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/C4-1.flac",
+      "root": "C4",
+      "hz": 265.2777,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/C5-3.flac",
+      "root": "C5",
+      "hz": 522.949,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/C5-1.flac",
+      "root": "C5",
+      "hz": 522.647,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/C6-3.flac",
+      "root": "C6",
+      "hz": 1034.4822,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/C6-1.flac",
+      "root": "C6",
+      "hz": 1039.874,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/C7-3.flac",
+      "root": "C7",
+      "hz": 2088.1742,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/C7-1.flac",
+      "root": "C7",
+      "hz": 2101.4844,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/E4-3.flac",
+      "root": "E4",
+      "hz": 329.818,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/E4-1.flac",
+      "root": "E4",
+      "hz": 330.9631,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/E5-3.flac",
+      "root": "E5",
+      "hz": 668.458,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/E5-1.flac",
+      "root": "E5",
+      "hz": 661.5439,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/E6-3.flac",
+      "root": "E6",
+      "hz": 1329.2159,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/E6-1.flac",
+      "root": "E6",
+      "hz": 1330.7523,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/G3-3.flac",
+      "root": "G3",
+      "hz": 195.8845,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/G3-1.flac",
+      "root": "G3",
+      "hz": 195.6584,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/G4-3.flac",
+      "root": "G4",
+      "hz": 394.722,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/G4-1.flac",
+      "root": "G4",
+      "hz": 390.4137,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/G5-3.flac",
+      "root": "G5",
+      "hz": 784.8971,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/G5-1.flac",
+      "root": "G5",
+      "hz": 783.9909,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "violin/G6-3.flac",
+      "root": "G6",
+      "hz": 1588.0343,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "violin/G6-1.flac",
+      "root": "G6",
+      "hz": 1567.0763,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    }
+  ]
+}

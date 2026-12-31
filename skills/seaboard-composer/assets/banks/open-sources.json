@@ -1,0 +1,1379 @@
+[
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl2_rr1.wav",
+    "sha": "f8d89266ff4ba94711e537db7a517795e5c01da6",
+    "key": "A#1",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl3_rr1.wav",
+    "sha": "ecdf8965687a37f91c0627dd8ef76de4058130ed",
+    "key": "A#1",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl2_rr1.wav",
+    "sha": "10a0ef18b56032d496e96cad2173bac8c8ecb605",
+    "key": "A#2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl3_rr1.wav",
+    "sha": "93c20135726fa3422c8813d0ed22b2ecfb68c3a5",
+    "key": "A#2",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl2_rr1.wav",
+    "sha": "bc92516cc9cbd3016ac9e2b7fa8bd679ffaf6c96",
+    "key": "A#3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl3_rr1.wav",
+    "sha": "9a9fdae75099907f8861a3a8a30c3e2eb5f1021a",
+    "key": "A#3",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl2_rr1.wav",
+    "sha": "1c0295a4162d751054647b98a5224abdda7829ff",
+    "key": "A#4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl3_rr1.wav",
+    "sha": "e07d593e46506b90e7526a1b145dbe91d8e3e206",
+    "key": "A#4",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl2_rr1.wav",
+    "sha": "5b327c8f95808da4995f74f5f6da82bf4792f457",
+    "key": "C2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl3_rr1.wav",
+    "sha": "f25d85bd4530c9ea296d809efb1d533075266217",
+    "key": "C2",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl2_rr1.wav",
+    "sha": "47868ef41bb3ca79f94706510d898b3cd0a6a0e2",
+    "key": "C3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl3_rr1.wav",
+    "sha": "84c8548bfefecd03a6670bb4e4738c6bcd716f73",
+    "key": "C3",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl2_rr1.wav",
+    "sha": "9e9df9d0336413de8ba7b3aa4f0a564bdee17346",
+    "key": "C4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl3_rr1.wav",
+    "sha": "3d6419cf2f174406312d09ee67392d5c1bf3193e",
+    "key": "C4",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl2_rr1.wav",
+    "sha": "779d9777b5ab5861123d6100701232f295f50ca2",
+    "key": "C5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl3_rr1.wav",
+    "sha": "c1db896d9a5d0098ba1fb9ce96eec691baa0174d",
+    "key": "C5",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl2_rr1.wav",
+    "sha": "cdcc49208e9b4771261c780e60eb81b7b20a942b",
+    "key": "D2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl3_rr1.wav",
+    "sha": "c055c33c5056474c2ee33cdae0d4c043cc552d80",
+    "key": "D2",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl2_rr1.wav",
+    "sha": "4a9ce914994589b289d46c3a122dc9ecc164767c",
+    "key": "D3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl3_rr1.wav",
+    "sha": "4251262bc348bec8392ea683178d20dd550216cc",
+    "key": "D3",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl2_rr1.wav",
+    "sha": "4e944c35e8b57972e927635c84e9896beff063ef",
+    "key": "D4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl3_rr1.wav",
+    "sha": "a7226be490b78dfc2c7794eb8cb9c75cca1529c2",
+    "key": "D4",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl2_rr1.wav",
+    "sha": "fc9190f0d7e9a1f4b8b08f98b961fbce3b810374",
+    "key": "D5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl3_rr1.wav",
+    "sha": "4a99df8e2e1488ad6b13e167f962fb8081d33faa",
+    "key": "D5",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl2_rr1.wav",
+    "sha": "0c66f6bb0744a8488c3607bc89935b7f6c2fbdc4",
+    "key": "E2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl3_rr1.wav",
+    "sha": "5e75a193d9a2312c72cd3c102d0de2060ca745de",
+    "key": "E2",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl2_rr1.wav",
+    "sha": "92f01526084bd01bc5f16344b11847220ef6d8ba",
+    "key": "E3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl3_rr1.wav",
+    "sha": "3eda79b6efb11d2b181964424bd4531628e306d1",
+    "key": "E3",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl2_rr1.wav",
+    "sha": "84de0c2a4f807f92bc51974f17f500cbb3865d13",
+    "key": "E4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl3_rr1.wav",
+    "sha": "22249902648d62d322123ac3fd69e71a1957abfc",
+    "key": "E4",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl2_rr1.wav",
+    "sha": "a9ade08485d9cc4b2b57e9b857222ccf424a2a48",
+    "key": "E5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl3_rr1.wav",
+    "sha": "b7d00815957b35158299b884a8f721a16f944c16",
+    "key": "E5",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl2_rr1.wav",
+    "sha": "86314722b774a5464f00788bbb5afdb8971d45d9",
+    "key": "F#2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl3_rr1.wav",
+    "sha": "29bc3c6cd6db18ccba66d842b8c3c6739833d9ea",
+    "key": "F#2",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl2_rr1.wav",
+    "sha": "353bab1d01d7c2102ca24ed71196eb8aa2f15764",
+    "key": "F#3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl3_rr1.wav",
+    "sha": "7d6a3e1528458aa83a0f34f7402232f8e9f08ebe",
+    "key": "F#3",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl2_rr1.wav",
+    "sha": "8448ee134d3c817cfe6c9ea387700be8578cd193",
+    "key": "F#4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl3_rr1.wav",
+    "sha": "5c8676eee77b6cb12d626479bccb8e6d56a6a07c",
+    "key": "F#4",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl2_rr1.wav",
+    "sha": "f3e0959b55b00ee7c76a83894da4e453653bead0",
+    "key": "G#1",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl3_rr1.wav",
+    "sha": "d762dada03371a216247ea2ae49fdc658f7d9be2",
+    "key": "G#1",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl2_rr1.wav",
+    "sha": "363c2d481c019aa766e8f1b38653b6a6c5afac96",
+    "key": "G#2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl3_rr1.wav",
+    "sha": "39e9b3b05aa204558ad6b121619ba0c89f1b9ed6",
+    "key": "G#2",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl2_rr1.wav",
+    "sha": "9dafb7ec9e6d79ebef68fa6f0cd1dd259d8d2b45",
+    "key": "G#3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl3_rr1.wav",
+    "sha": "7bdbd08c5b2010365b687dbe7453d886f5829ac9",
+    "key": "G#3",
+    "dynamic": "3"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl2_rr1.wav",
+    "sha": "877c31e4053b6761c847720f7e175267c03bf469",
+    "key": "G#4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "tenor",
+    "repo": "sgossner/VCSL",
+    "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+    "file": "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl3_rr1.wav",
+    "sha": "417fff41d98da184976306d59d292fb7cf397e63",
+    "key": "G#4",
+    "dynamic": "3"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a2_vl1_rr1_2.wav",
+    "sha": "a4aefaaab3b49efda38482e6d8dbdb206d596fc8",
+    "key": "a2",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a2_vl2_rr1_2.wav",
+    "sha": "66b324ab3c7a1ca266df53fed491662a7cfa8a4b",
+    "key": "a2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a2_vl4_rr1_2.wav",
+    "sha": "176b22d2febdecc40c0003cd2a771d6df4ec94d1",
+    "key": "a2",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a3_vl1_rr1_2.wav",
+    "sha": "d03b6dbd4c5f8d4b3d7ff109049fafc0410e1594",
+    "key": "a3",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a3_vl2_rr1_2.wav",
+    "sha": "69054524808ec9fbbdec06c716421f80c5582af6",
+    "key": "a3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a3_vl4_rr1_2.wav",
+    "sha": "0f77e1258669abd7190dd563394e51c8a174f85f",
+    "key": "a3",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a4_vl1_rr1_2.wav",
+    "sha": "50736a400f03dfa7d4f200bfb6cf93c88f9c60ca",
+    "key": "a4",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a4_vl2_rr1_2.wav",
+    "sha": "0d637e951e183d4a8ce9c7456e40313f29dc267f",
+    "key": "a4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a4_vl4_rr1_2.wav",
+    "sha": "8ad3db3d68ae22b52f1cd34d9fa83c7cde32fff8",
+    "key": "a4",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a5_vl1_rr1_2.wav",
+    "sha": "68b5754bac6601e640df8e5a49c8152fc2432291",
+    "key": "a5",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a5_vl2_rr1_2.wav",
+    "sha": "c30edc906b0121211989b2853f3e6b3099c9499d",
+    "key": "a5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/a5_vl4_rr1_2.wav",
+    "sha": "2f6941bd77200db1f886a17b51f4ce9ddacfa0dd",
+    "key": "a5",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c3_vl1_rr1_2.wav",
+    "sha": "0c0e92929c0578a7cbbb2e557c5ff221e6edb98b",
+    "key": "c3",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c3_vl2_rr1_2.wav",
+    "sha": "9213c6b302fd051bd6fcb8d7a5c91ecfd8808bf0",
+    "key": "c3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c3_vl4_rr1_2.wav",
+    "sha": "f855bdd1eb35fbafc27bd86b3233499c5635a3ee",
+    "key": "c3",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c4_vl1_rr1_2.wav",
+    "sha": "12dd67ed6337e133dca9a0123631059d8d9bbb5f",
+    "key": "c4",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c4_vl2_rr1_2.wav",
+    "sha": "29c8f04c3b76b1b96319abff9a26ddbf254eba1f",
+    "key": "c4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c4_vl4_rr1_2.wav",
+    "sha": "3ade0251c9b93cc7ea6fed9299853c41e69d24d2",
+    "key": "c4",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c5_vl1_rr1_2.wav",
+    "sha": "5b4240f693148fdf5468fed073be55bea49361ad",
+    "key": "c5",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c5_vl2_rr1_2.wav",
+    "sha": "42978c186296fd5947aa41ab0655fffdbb9c9bbd",
+    "key": "c5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c5_vl4_rr1_2.wav",
+    "sha": "81387a030e6d7ba40b5546a5a688e20f13fb7a0a",
+    "key": "c5",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c6_vl1_rr1_2.wav",
+    "sha": "3a7da775f4d00b4c13579c482596aaf526ec2831",
+    "key": "c6",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c6_vl2_rr1_2.wav",
+    "sha": "1a486cb1a31915a6d08b048ab4f772d63a81f072",
+    "key": "c6",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/c6_vl4_rr1_2.wav",
+    "sha": "fcea2d04e7241eedfb493b4cf817205a3dcd48ca",
+    "key": "c6",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/db2_vl1_rr1_2.wav",
+    "sha": "d4c2a4aedc818b197d49158e6484f69b4242be28",
+    "key": "db2",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/db2_vl2_rr1_2.wav",
+    "sha": "160922fc5b9a4787c726f09daab13ef65196c6c6",
+    "key": "db2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/db2_vl4_rr1_2.wav",
+    "sha": "25c4012239ee32feb0791e4d60e61b706a26f407",
+    "key": "db2",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/e2_vl1_rr1_2.wav",
+    "sha": "5f08e10e7da469da35cda6f8be2a82eb4ffc03f4",
+    "key": "e2",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/e2_vl2_rr1_2.wav",
+    "sha": "c0c4e010e65689b691367f3365f5c64abb8acb7f",
+    "key": "e2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/e2_vl4_rr1_2.wav",
+    "sha": "1e4f5281bd7fb08d0cfee8cac73d9ba43ca4d874",
+    "key": "e2",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb3_vl1_rr1_2.wav",
+    "sha": "f40183be80a9631e68cc137a30bfb4e7a91c8fff",
+    "key": "eb3",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb3_vl2_rr1_2.wav",
+    "sha": "75a914a59240a4fa77fc3325f6abd8bb59ace4cf",
+    "key": "eb3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb3_vl4_rr1_2.wav",
+    "sha": "6c96e6ce754a5a0bd12be1ffdec0939d9c9f5805",
+    "key": "eb3",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb4_vl1_rr1_2.wav",
+    "sha": "601cacef552fea504ffbd1891cedf334bf90c0f1",
+    "key": "eb4",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb4_vl2_rr1_2.wav",
+    "sha": "cab24dc8f1544effb82fa7a618f2b1e63024f325",
+    "key": "eb4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb4_vl4_rr1_2.wav",
+    "sha": "82bcea85dc53f829f7572124159fe963c96fb0be",
+    "key": "eb4",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb5_vl1_rr1_2.wav",
+    "sha": "1099eb64001e27f614b8b2f9f87748ea53edb623",
+    "key": "eb5",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb5_vl2_rr1_2.wav",
+    "sha": "000a3e381b3bb2027677033232885e85ba13906a",
+    "key": "eb5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/eb5_vl4_rr1_2.wav",
+    "sha": "aa8dc813b35a1a77169f2aefd2db488ff795617c",
+    "key": "eb5",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb2_vl1_rr1_2.wav",
+    "sha": "e4832cd0e0411fd377b2dd82e631d9dc2628166c",
+    "key": "gb2",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb2_vl2_rr1_2.wav",
+    "sha": "5f6336d3d4d72983b2bf7729c66bf3a38224848b",
+    "key": "gb2",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb2_vl4_rr1_2.wav",
+    "sha": "5691585d5f06c5a1b194fe8012d169a25439808d",
+    "key": "gb2",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb3_vl1_rr1_2.wav",
+    "sha": "b53661998f305b4371f3d44087be6ec2e6bd8374",
+    "key": "gb3",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb3_vl2_rr1_2.wav",
+    "sha": "5b6e2fd29cb4045884dd64dca602c66dea218a68",
+    "key": "gb3",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb3_vl4_rr1_2.wav",
+    "sha": "3ec7b8497d6cf0915a99e64bd9b053187b07d003",
+    "key": "gb3",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb4_vl1_rr1_2.wav",
+    "sha": "bc5d76dad63aab44285f01076b8b962cfebaecdb",
+    "key": "gb4",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb4_vl2_rr1_2.wav",
+    "sha": "b3b43dff051cb9530ad017f2874ae3caf9464860",
+    "key": "gb4",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb4_vl4_rr1_2.wav",
+    "sha": "0b34eb355c1e9dcdeeb024ed8b11b42b7f5d1cfd",
+    "key": "gb4",
+    "dynamic": "4"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb5_vl1_rr1_2.wav",
+    "sha": "bb2dd3f9d07d8a664a83ee2800a6a6c7c2609a6c",
+    "key": "gb5",
+    "dynamic": "1"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb5_vl2_rr1_2.wav",
+    "sha": "e76f4ba90c919b13db944d878ae7eec2d8186be2",
+    "key": "gb5",
+    "dynamic": "2"
+  },
+  {
+    "tone": "archtop",
+    "repo": "sfzinstruments/karoryfer.shinyguitar",
+    "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+    "file": "Samples/electric/gb5_vl4_rr1_2.wav",
+    "sha": "a50a8508653e2051ef04e60d55895812a43f5987",
+    "key": "gb5",
+    "dynamic": "4"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a2_f_rr1.wav",
+    "sha": "a5e573691aa06ac30c21544374a46037c4ef28a4",
+    "key": "a2",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a2_ff_rr1.wav",
+    "sha": "514641ec28b0486352abd6dff69889a7cc29bf12",
+    "key": "a2",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a2_p_rr1.wav",
+    "sha": "62f5001bce10bfdf2f515be7aa06c3f5fa9c12f3",
+    "key": "a2",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a2_pp_rr1.wav",
+    "sha": "f2d0e92d0e3980de2c67b86ce00c19100d7846a2",
+    "key": "a2",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a3_f_rr1.wav",
+    "sha": "ec0c04ebb6254bfbaf55107da4a986bb3622ae9c",
+    "key": "a3",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a3_ff_rr1.wav",
+    "sha": "9dbf24b71c3564c4336ca2182deca9ff794595f7",
+    "key": "a3",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a3_p_rr1.wav",
+    "sha": "40e000a910fbb97889dad42bedea24552150d1cf",
+    "key": "a3",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a3_pp_rr1.wav",
+    "sha": "fc93fefcdb83c5d4813f32ab13e728d732319b67",
+    "key": "a3",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a4_f_rr1.wav",
+    "sha": "f2609b4b3fffa7a800cee7edfaa25cac66012e9e",
+    "key": "a4",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a4_ff_rr1.wav",
+    "sha": "d051593e6427328c8c95c19d185e217d9a2adbd5",
+    "key": "a4",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a4_p_rr1.wav",
+    "sha": "3f44570e4a283a278b3ef6f418cc7a94518066ca",
+    "key": "a4",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/a4_pp_rr1.wav",
+    "sha": "1f511eace88b722d4da1cdbd21b26d8b34af5b73",
+    "key": "a4",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c3_f_rr1.wav",
+    "sha": "e377845aa4d29f01e4485f8dc68ee936814d5a78",
+    "key": "c3",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c3_ff_rr1.wav",
+    "sha": "eb2af27cade55daae3972ebbb30257aa42c6ab56",
+    "key": "c3",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c3_p_rr1.wav",
+    "sha": "a7dff16292e84847a94ff9a2af6ac8dfac97a865",
+    "key": "c3",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c3_pp_rr1.wav",
+    "sha": "d63d371fd1f4be5212f239272002b2fab499c418",
+    "key": "c3",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c4_f_rr1.wav",
+    "sha": "dce2dee367417812c20f95953533b8a3b162690c",
+    "key": "c4",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c4_ff_rr1.wav",
+    "sha": "4af0b39d2a1db7fb6ea5964a1e36c9bfc8352632",
+    "key": "c4",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c4_p_rr1.wav",
+    "sha": "6ca37ed3181a6dd44943667834bf6bbc2e52bbb4",
+    "key": "c4",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c4_pp_rr1.wav",
+    "sha": "c3c455a8407332afcc368d080904187529fcfd24",
+    "key": "c4",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c5_f_rr1.wav",
+    "sha": "2ad45abebf157bb7b5020edf1d9dd8a0c14536fc",
+    "key": "c5",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c5_ff_rr1.wav",
+    "sha": "9e235ca62e9be020d8d06334238e3ed82f7b2d40",
+    "key": "c5",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c5_p_rr1.wav",
+    "sha": "d5e217d7ae82d5b92479ca8b977378235c2a44e2",
+    "key": "c5",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/c5_pp_rr1.wav",
+    "sha": "fa7d9c1d477ba8e5d0d6a053fe9010a03cf2f48b",
+    "key": "c5",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/db2_f_rr1.wav",
+    "sha": "6c9ef40f284242defb8d2768fca96aba432e972b",
+    "key": "db2",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/db2_ff_rr1.wav",
+    "sha": "f5cc3c22d1247292b997e62c66eca16317c96a0c",
+    "key": "db2",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/db2_p_rr1.wav",
+    "sha": "ab5ddb91b687cf37ec6d34b5551a4429d5dba6a8",
+    "key": "db2",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/db2_pp_rr1.wav",
+    "sha": "e8a20b5f37e50639abfe74bf3db0858f434afd11",
+    "key": "db2",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/e2_f_rr1.wav",
+    "sha": "6ce5f45b31802bedd9f8271dd8b4a6328297677c",
+    "key": "e2",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/e2_ff_rr1.wav",
+    "sha": "67e57ca739e2bcf72ded99c78d7e5935a8813f71",
+    "key": "e2",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/e2_p_rr1.wav",
+    "sha": "419bcedb1b61a721365fde6afeecb7615f526781",
+    "key": "e2",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/e2_pp_rr1.wav",
+    "sha": "9646cb98b5800d46492400fc0d5de6e9e1578484",
+    "key": "e2",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb3_f_rr1.wav",
+    "sha": "2d79cbaf8ccaab9f09e6bec1e46481ee87037e4a",
+    "key": "eb3",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb3_ff_rr1.wav",
+    "sha": "0cfd1265b54e7928e463eb68a4f1275c874d1661",
+    "key": "eb3",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb3_p_rr1.wav",
+    "sha": "86169b62f03689d712bdc8b6cbee42f4beabcacb",
+    "key": "eb3",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb3_pp_rr1.wav",
+    "sha": "1bb1bea47ce383758966921badac795d39d595da",
+    "key": "eb3",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb4_f_rr1.wav",
+    "sha": "2c967da452613efac70ebfc477490ff9b0cbb08d",
+    "key": "eb4",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb4_ff_rr1.wav",
+    "sha": "d170fe26ee5aa42429f02202aea721062ca8cf44",
+    "key": "eb4",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb4_p_rr1.wav",
+    "sha": "a8073a1e4cfc61955f6ab9e72acf530fc63dc75e",
+    "key": "eb4",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb4_pp_rr1.wav",
+    "sha": "cae925f95ff95e302dde4eb9f0fb6ae4291b0c14",
+    "key": "eb4",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb5_f_rr1.wav",
+    "sha": "89f1d7a58b1f5d1dd8892b41363f676ad4ae343f",
+    "key": "eb5",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb5_ff_rr1.wav",
+    "sha": "8a6db18cc473945fa312754441eb6e634caf8eeb",
+    "key": "eb5",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb5_p_rr1.wav",
+    "sha": "9062cfdca7cb0914189c581e5c3143733b96c85c",
+    "key": "eb5",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/eb5_pp_rr1.wav",
+    "sha": "ca5b741f99743317a50e401d89dd23f412e005c6",
+    "key": "eb5",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb2_f_rr1.wav",
+    "sha": "9f6dc96d1517897e4a88f5a67d63528763e9d7d4",
+    "key": "gb2",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb2_ff_rr1.wav",
+    "sha": "cbea71ed9e601ab2378edccf636575cb5a9dc364",
+    "key": "gb2",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb2_p_rr1.wav",
+    "sha": "30c6a7858951994e3c3d882e242243af9e3c67aa",
+    "key": "gb2",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb2_pp_rr1.wav",
+    "sha": "042845c5654d37681c390323b8733b1ea54b17ec",
+    "key": "gb2",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb3_f_rr1.wav",
+    "sha": "f36cf7007997c52fb3111670f1c207d29d6a0520",
+    "key": "gb3",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb3_ff_rr1.wav",
+    "sha": "cac47287360dbb5a5e013b839b17dfa5f56d18dd",
+    "key": "gb3",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb3_p_rr1.wav",
+    "sha": "05fd47c36bb5e573d4c90ee9eaa6e89b7c821290",
+    "key": "gb3",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb3_pp_rr1.wav",
+    "sha": "2852ca7b411dbde170ddbe8ae8215d3d26683e5c",
+    "key": "gb3",
+    "dynamic": "pp"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb4_f_rr1.wav",
+    "sha": "3db16ea333c6d158a98eb5df9f4d34d561d3122b",
+    "key": "gb4",
+    "dynamic": "f"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb4_ff_rr1.wav",
+    "sha": "2ad0edbe6a8b47bd72e092d05ddb211a591f67bb",
+    "key": "gb4",
+    "dynamic": "ff"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb4_p_rr1.wav",
+    "sha": "27808bef1dbb933d29637684fa9796e3caffdd0e",
+    "key": "gb4",
+    "dynamic": "p"
+  },
+  {
+    "tone": "jbass",
+    "repo": "sfzinstruments/karoryfer.growlybass",
+    "revision": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+    "file": "sustain/gb4_pp_rr1.wav",
+    "sha": "b63870899721759c9e49bc6a0a2080ad267db70b",
+    "key": "gb4",
+    "dynamic": "pp"
+  }
+]

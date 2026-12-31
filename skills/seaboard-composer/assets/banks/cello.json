@@ -1,0 +1,328 @@
+{
+  "samples": [
+    {
+      "file": "cello/A3-1.flac",
+      "root": "A3",
+      "hz": 220.0,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/A3-3.flac",
+      "root": "A3",
+      "hz": 220.0,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/B2-1.flac",
+      "root": "B2",
+      "hz": 123.4708,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/B2-3.flac",
+      "root": "B2",
+      "hz": 123.3283,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/B4-1.flac",
+      "root": "B4",
+      "hz": 493.0282,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/B4-3.flac",
+      "root": "B4",
+      "hz": 493.8833,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/C2-1.flac",
+      "root": "C2",
+      "hz": 65.4064,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/C2-3.flac",
+      "root": "C2",
+      "hz": 65.4064,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/C4-1.flac",
+      "root": "C4",
+      "hz": 261.6256,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/C4-3.flac",
+      "root": "C4",
+      "hz": 262.5339,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/D3-1.flac",
+      "root": "D3",
+      "hz": 147.087,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/D3-3.flac",
+      "root": "D3",
+      "hz": 146.7476,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/D5-1.flac",
+      "root": "D5",
+      "hz": 586.9904,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/D5-3.flac",
+      "root": "D5",
+      "hz": 585.9741,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/E2-1.flac",
+      "root": "E2",
+      "hz": 82.1218,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/E2-1-rr2.flac",
+      "root": "E2",
+      "hz": 82.1218,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/E2-3.flac",
+      "root": "E2",
+      "hz": 81.9323,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/E4-1.flac",
+      "root": "E4",
+      "hz": 328.2974,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/E4-3.flac",
+      "root": "E4",
+      "hz": 332.496,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/F3-1.flac",
+      "root": "F3",
+      "hz": 174.6141,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/F3-3.flac",
+      "root": "F3",
+      "hz": 174.1105,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/F5-1.flac",
+      "root": "F5",
+      "hz": 700.0721,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/F5-3.flac",
+      "root": "F5",
+      "hz": 698.86,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/G2-1.flac",
+      "root": "G2",
+      "hz": 97.9423,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/G2-3.flac",
+      "root": "G2",
+      "hz": 97.9989,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    },
+    {
+      "file": "cello/G4-1.flac",
+      "root": "G4",
+      "hz": 392.2219,
+      "layer": 1,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.0,
+      "high": 0.49999999999999994
+    },
+    {
+      "file": "cello/G4-3.flac",
+      "root": "G4",
+      "hz": 392.4485,
+      "layer": 3,
+      "loop": [
+        1.17,
+        2.535
+      ],
+      "low": 0.5,
+      "high": 1
+    }
+  ]
+}
