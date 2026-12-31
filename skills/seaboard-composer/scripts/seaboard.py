@@ -153,10 +153,11 @@ def write_score(s, path, base, mp3=False, stems=False, rate=44100, midi_only=Fal
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     group = p.add_mutually_exclusive_group(required=True)
-    for name in ["models", "tones", "demo", "ports", "probe"]:
+    for name in ["models", "tones", "demo", "ports", "probe", "chords", "companions"]:
         group.add_argument("--" + name, action="store_true")
     for name in [
         "score",
+        "ensemble",
         "import-mpe",
         "play",
         "calibrate",
@@ -179,7 +180,30 @@ def main():
     p.add_argument("--rate", type=int, choices=[44100, 48000, 96000], default=44100)
     for opt in ["mp3", "stems", "midi-only"]:
         p.add_argument("--" + opt, action="store_true")
+    p.add_argument(
+        "--composer-dir",
+        type=Path,
+        action="append",
+        default=[],
+        help="Trusted skill root, checkout or directory of composer repositories. Repeatable.",
+    )
+    p.add_argument(
+        "--export-parts",
+        action="store_true",
+        help="Expand ensemble JSON without rendering",
+    )
     a = p.parse_args()
+    if a.ensemble or a.companions:
+        from band import dispatch
+
+        return dispatch(a)
+    check(not a.export_parts, "Use --export-parts with --ensemble")
+    if a.chords:
+        from gear import CHORDS
+
+        for key, intervals in CHORDS.items():
+            print(key, *intervals)
+        return print("triad 1 3 5 (scale degrees)\nseventh 1 3 5 7 (scale degrees)")
     if a.compare:
         from comparison import compare
 
@@ -281,5 +305,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, KeyError, OSError) as e:
+    except (ValueError, KeyError, TypeError, OSError) as e:
         raise SystemExit(f"Seaboard: {e}")

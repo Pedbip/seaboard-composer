@@ -1,4 +1,4 @@
 interface:
   display_name: "Seaboard Composer"
-  short_description: "Compose 5D Seaboard performances and render audio and MPE."
+  short_description: "Compose 5D Seaboard music and mix nine Composer engines."
   default_prompt: "Use $seaboard-composer to write an original Seaboard cue with independent finger glides. Export MP3, WAV, MIDI and JSON."

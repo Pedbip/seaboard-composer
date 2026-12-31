@@ -255,15 +255,227 @@ class Ecosystem(unittest.TestCase):
             panel(model="rise-2", gear=["snapcase-m-original"])
 
 
+class Harmony(unittest.TestCase):
+    def test_fixed_dictionary(self):
+        from gear import CHORDS
+
+        guide = (ROOT / "references/chords.md").read_text("utf8")
+        self.assertEqual(len(CHORDS), 26)
+        for name, steps in CHORDS.items():
+            with self.subTest(name=name):
+                self.assertIn(f"| {name} | {' '.join(map(str, steps))} |", guide)
+                p = panel(
+                    [{"at": 0, "note": "C4", "dur": 1, "chord": name}],
+                    semitoneLegato=False,
+                )
+                self.assertEqual([n.pitch - 60 for n in p.notes], steps)
+                self.assertEqual(len({n.channel for n in p.notes}), len(steps))
+
+    def test_diatonic(self):
+        from gear import SCALES
+
+        for mode, steps in SCALES.items():
+            for quality, count in [("triad", 3), ("seventh", 4)]:
+                p = panel(
+                    [[0, 60, 1]],
+                    scale={"mode": mode},
+                    chords={"type": quality},
+                    semitoneLegato=False,
+                )
+                self.assertEqual(
+                    [n.pitch - 60 for n in p.notes],
+                    [
+                        steps[i % len(steps)] + 12 * (i // len(steps))
+                        for i in range(0, count * 2, 2)
+                    ],
+                )
+        p = panel([[0, 62, 1]], scale={"mode": "major"}, chords={"type": "seventh"})
+        self.assertEqual([n.pitch for n in p.notes], [62, 65, 69, 72])
+
+    def test_inversions(self):
+        p = panel(
+            [
+                {
+                    "at": 0,
+                    "note": "C4",
+                    "dur": 1,
+                    "chord": {"type": "maj", "inversion": 1},
+                },
+                {"at": 1, "note": "D4", "dur": 1, "chord": "min"},
+            ],
+            chords={"bass": True},
+        )
+        self.assertEqual([n.pitch for n in p.notes], [48, 64, 67, 72, 50, 62, 65, 69])
+        for override in [
+            {"inversion": 3},
+            {"inversion": 1, "adaptive": True},
+            {"typ": "min"},
+        ]:
+            with self.assertRaises(ValueError):
+                panel([[0, 60, 1]], chords=override)
+        with self.assertRaises(ValueError):
+            panel([[0, 60, 1]], model="block", glideLock=True, chords={"type": "min"})
+
+    def test_adaptive_keeps_surface(self):
+        p = panel(
+            [[0, 48, 1], [1, 50, 1]],
+            model="block",
+            chords={"type": "maj", "adaptive": True},
+        )
+        self.assertEqual(len(p.notes), 6)
+        self.assertTrue(all(p.left <= n.pitch < p.left + p.size for n in p.notes))
+
+
+class Band(unittest.TestCase):
+    def test_followers(self):
+        from band import expand
+
+        spec = {
+            "bpm": 90,
+            "harmony": [["D3", "min"], ["G3", "7"]],
+            "parts": [
+                {"engine": "seaboard", "follow": "chord"},
+                {"engine": "stylophone", "follow": "pulse"},
+            ],
+        }
+        a, b = expand(spec, OUT)
+        self.assertEqual(a["score"]["notes"][0][1], [50, 53, 57])
+        synth = b["score"]["tracks"][0]
+        self.assertEqual(synth["voice"], "cross")
+        self.assertEqual(len(synth["bars"][0]), 6)
+        self.assertNotIn("score", spec["parts"][0])
+        self.assertEqual(synth["bars"][1][2][1], [65])
+
+    def test_missing_or_ambiguous(self):
+        from band import expand
+
+        part = {"engine": "seaboard"}
+        for bad in [
+            {"engine": "other"},
+            dict(part, id="../escape"),
+            dict(part, score={"bpm": 130}),
+            dict(part, score={"tempoMap": [[0, 90]]}),
+            dict(part, follow="root"),
+            {"engine": "stylophone", "double": "later"},
+        ]:
+            with self.assertRaises(ValueError):
+                expand({"bpm": 90, "parts": [bad]}, OUT)
+        with self.assertRaises(ValueError):
+            expand({"bpm": 90, "parts": [part, part]}, OUT)
+
+    def test_native_ensemble(self):
+        import tempfile
+        from argparse import Namespace
+
+        from band import dispatch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / "demo.json"
+            out = Path(tmp) / "result"
+            save(
+                src,
+                {
+                    "bpm": 120,
+                    "parts": [
+                        {
+                            "id": k,
+                            "engine": "seaboard",
+                            "at": i,
+                            "score": {
+                                "notes": [[0, 60 + i, 0.4]],
+                                "tone": "pluck",
+                                "tail": 0.4,
+                            },
+                        }
+                        for i, k in enumerate(["a", "b"])
+                    ],
+                },
+            )
+            options = Namespace(
+                ensemble=src,
+                out=out,
+                composer_dir=[],
+                rate=44100,
+                mp3=False,
+                stems=True,
+                companions=False,
+                export_parts=False,
+                midi_only=False,
+                bank=None,
+                tone=None,
+                profile=None,
+                model=None,
+            )
+            dispatch(options)
+            song = mido.MidiFile(out / "mix.mid")
+            self.assertEqual(
+                [
+                    [m.port for m in tr if m.type == "midi_port"]
+                    for tr in song.tracks[1:]
+                ],
+                [[0], [1]],
+            )
+            for i, tr in enumerate(song.tracks[1:]):
+                tick = 0
+                for msg in tr:
+                    tick += msg.time
+                    if msg.type == "note_on":
+                        self.assertEqual(tick, i * 960)
+                        break
+            a = sf.read(out / "stem-a.wav")[0]
+            b = sf.read(out / "stem-b.wav")[0]
+            self.assertTrue(np.all(b[:22050] == 0))
+            self.assertLess(abs(a + b - sf.read(out / "mix.wav")[0]).max(), 1e-6)
+            with self.assertRaises(ValueError):
+                dispatch(options)
+
+    def test_portable_export(self):
+        import tempfile
+        from argparse import Namespace
+
+        from band import TOOLS, dispatch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "scores"
+            dispatch(
+                Namespace(
+                    ensemble=ROOT / "assets/harbor.json",
+                    out=out,
+                    composer_dir=[],
+                    mp3=False,
+                    stems=False,
+                    companions=False,
+                    export_parts=True,
+                    midi_only=False,
+                    bank=None,
+                    tone=None,
+                    profile=None,
+                    model=None,
+                )
+            )
+            spec = load_json(out / "expanded.json")
+            self.assertEqual({p["engine"] for p in spec["parts"]}, set(TOOLS))
+            self.assertEqual(len(list(out.glob("part-*.json"))), 10)
+            self.assertFalse((out / "mix.wav").exists())
+
+
 class Audio(unittest.TestCase):
     def gesture(self, tone, mode="expressive", **kw):
-        n = dict(at=0, dur=1, note=69, strike=0.8, press=0.6, slide=0.5, lift=0.9)
+        n = {
+            "at": 0,
+            "dur": 1,
+            "note": 69,
+            "strike": 0.8,
+            "press": 0.6,
+            "slide": 0.5,
+            "lift": 0.9,
+        }
         p = panel([n | kw], tone=tone, bpm=60, response=mode)
         return voice(p, p.notes[0], 44100, 0, OUT).mean(axis=1)
 
     def high_ratio(self, x, start, end):
-        part = x[round(44100 * start):round(44100 * end)]
-        spec = abs(np.fft.rfft(part * np.hanning(len(part))))**2
+        part = x[round(44100 * start) : round(44100 * end)]
+        spec = abs(np.fft.rfft(part * np.hanning(len(part)))) ** 2
         freqs = np.fft.rfftfreq(len(part), 1 / 44100)
         return spec[freqs > 1100].sum() / spec.sum()
 
@@ -296,6 +508,7 @@ class Audio(unittest.TestCase):
             t = np.arange(len(x)) / 44100
             amp = abs(x[22050:44100])
             return abs(amp @ np.exp(4j * np.pi * t[22050:44100])) / amp.sum()
+
         old = modulation(self.gesture("tide", "classic", slide=1))
         new = modulation(self.gesture("tide", slide=1))
         self.assertGreater(new, old + 0.15)
@@ -311,10 +524,9 @@ class Audio(unittest.TestCase):
     def test_bend_pitch(self):
         x = self.gesture("ember", glide=[[0, 0], [0.25, 0], [0.5, 12], [1, 12]])
         for offset, expected in [(0, 440), (26000, 880)]:
-            chunk = x[offset:offset + 11025]
+            chunk = x[offset : offset + 11025]
             peak = np.argmax(abs(np.fft.rfft(chunk * np.hanning(len(chunk))))) * 4
             self.assertAlmostEqual(peak, expected, delta=5)
-
 
     def test_voices(self):
         for tone in PATCHES:

@@ -7,7 +7,7 @@
     {
       "name": "seaboard-composer",
       "source": "./",
-      "description": "Compose and edit polyphonic Seaboard gestures with Python. Render WAV, MP3 and MPE MIDI."
+      "description": "Compose Seaboard music with 5D touch, nine Composer engines and the Stylophone synth."
     }
   ],
   "metadata": {

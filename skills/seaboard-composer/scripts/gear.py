@@ -33,6 +33,12 @@ SCALES = {
     "dorian": [0, 2, 3, 5, 7, 9, 10],
     "mixolydian": [0, 2, 4, 5, 7, 9, 10],
     "pentatonic": [0, 2, 4, 7, 9],
+    "phrygian": [0, 1, 3, 5, 7, 8, 10],
+    "lydian": [0, 2, 4, 6, 7, 9, 11],
+    "locrian": [0, 1, 3, 5, 6, 8, 10],
+    "harmonic-minor": [0, 2, 3, 5, 7, 8, 11],
+    "minor-pentatonic": [0, 3, 5, 7, 10],
+    "blues": [0, 3, 5, 6, 7, 10],
     "chromatic": list(range(12)),
 }
 CHORDS = {
@@ -45,6 +51,23 @@ CHORDS = {
     "m7": [0, 3, 7, 10],
     "maj7": [0, 4, 7, 11],
     "power": [0, 7],
+    "aug": [0, 4, 8],
+    "6": [0, 4, 7, 9],
+    "m6": [0, 3, 7, 9],
+    "dim7": [0, 3, 6, 9],
+    "m7b5": [0, 3, 6, 10],
+    "mMaj7": [0, 3, 7, 11],
+    "7sus4": [0, 5, 7, 10],
+    "add9": [0, 4, 7, 14],
+    "madd9": [0, 3, 7, 14],
+    "9": [0, 4, 7, 10, 14],
+    "m9": [0, 3, 7, 10, 14],
+    "maj9": [0, 4, 7, 11, 14],
+    "11": [0, 4, 7, 10, 14, 17],
+    "m11": [0, 3, 7, 10, 14, 17],
+    "13": [0, 4, 7, 10, 14, 17, 21],
+    "7b9": [0, 4, 7, 10, 13],
+    "7#9": [0, 4, 7, 10, 15],
 }
 DRUMS = [36, 38, 42, 46, 41, 45, 48, 50, 39, 37, 49, 51, 54, 56, 60, 64]
 
@@ -109,7 +132,8 @@ def harmony(c, events):
     mode = scale.get("mode", "major")
     check(mode in SCALES, "Unknown scale")
     keys = [n for n in range(128) if (n - root) % 12 in SCALES[mode]]
-    chords = c.get("chords", {})
+    defaults = c.get("chords", {})
+    check(isinstance(defaults, dict), "chords must be an object")
     layers = c.get("arp", [])
     check(
         isinstance(layers, list) and len(layers) <= 3,
@@ -144,6 +168,18 @@ def harmony(c, events):
             pitches = list(
                 dict.fromkeys(min(keys, key=lambda k: abs(k - q)) for q in pitches)
             )
+        override = e.pop("chord", None)
+        if isinstance(override, str):
+            override = {"type": override}
+        check(
+            override is None or isinstance(override, dict),
+            "chord must be a quality or object",
+        )
+        chords = defaults | (override or {})
+        check(
+            set(chords) <= {"type", "adaptive", "bass", "inversion"},
+            "Unknown chord control",
+        )
         if chords:
             check(len(pitches) == 1, "Smart chords take one input key")
             q = pitches[0]
@@ -157,13 +193,31 @@ def harmony(c, events):
             else:
                 check(typ in CHORDS, "Unknown chord")
                 pitches = [q + i for i in CHORDS[typ]]
+            inversion = integer(chords.get("inversion", 0), 0, len(pitches) - 1)
+            check(
+                not (inversion and chords.get("adaptive")),
+                "Choose fixed inversion or adaptive voicing",
+            )
+            for _ in range(inversion):
+                pitches = sorted([*pitches[1:], pitches[0] + 12])
             if chords.get("adaptive") and prev:
                 options = [
-                    sorted([n - 12 if i >= j else n for i, n in enumerate(pitches)])
+                    sorted({n - 12 if i >= j else n for i, n in enumerate(pitches)})
                     for j in range(1, len(pitches) + 1)
                 ]
+                size, base = MODELS[c["model"]][1:3]
+                units = c.get("units", 1)
+                left = note(c.get("left", max(0, base - 12 * (units - 1))))
+                valid = [
+                    v
+                    for v in options
+                    if len(v) == len(pitches)
+                    and v[0] >= left
+                    and v[-1] < left + units * size
+                ]
                 pitches = min(
-                    options, key=lambda x: sum(abs(a - b) for a, b in zip(x, prev))
+                    valid or options,
+                    key=lambda x: sum(abs(a - b) for a, b in zip(x, prev)),
                 )
             prev = pitches
             if chords.get("bass"):
@@ -272,9 +326,16 @@ def prepare(c):
                 sounds.append([b, c["slots"][slot]])
         if sounds:
             c["sounds"] = sorted([*c.get("sounds", []), *sounds])
+    check(
+        c.get("lightpad", {}).get("mode", "notes") in ("notes", "drums"),
+        "Invalid Lightpad mode",
+    )
     if c.get("lightpad", {}).get("mode") == "drums":
         check(
-            all(isinstance(e, dict) and "pad" in e for e in c["notes"]),
+            all(
+                isinstance(e, dict) and "pad" in e and "chord" not in e
+                for e in c["notes"]
+            ),
             "Keep the drum grid on its own track",
         )
         check(
@@ -283,7 +344,14 @@ def prepare(c):
         )
         c.setdefault("semitoneLegato", False)
         c["drums"] = True
-    if any(k in c for k in ("arp", "chords", "scale", "quantize", "loop", "lightpad")):
+    if c.get("chords") or any(isinstance(e, dict) and "chord" in e for e in c["notes"]):
+        check(
+            not c.get("glideLock") or c.get("arp"),
+            "Glide Lock is monophonic. Arpeggiate the chord or release the lock.",
+        )
+    if any(
+        k in c for k in ("arp", "chords", "scale", "quantize", "loop", "lightpad")
+    ) or any(isinstance(e, dict) and "chord" in e for e in c["notes"]):
         events = list(harmony(c, c["notes"]))
         loop = c.get("loop")
         if loop:

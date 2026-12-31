@@ -1,60 +1,52 @@
-# Calibração de timbres e bancos gravados
+# Sound banks and calibration
 
-## Material incluído
+The [VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/) contributes 129 sustained CC0 notes. Credit Versilian Studios, Sam Gossner, Simon Dalzell / Ivy Audio and Elan Hickler. See the [source revision](https://github.com/sgossner/VSCO-2-CE/tree/52ceb8232052f43e60090dbdccc6eff7d0252ac2) and [file manifest](../assets/banks/sources.json). Another [153 notes](roli.md) bring the total to 282.
 
-O conjunto completo tem 282 notas. As 153 de sax tenor, guitarra e baixo estão detalhadas em [referências sonoras e comparação com o Equator2](roli.md). Esta seção descreve as primeiras 129 notas.
+The VSCO extracts use mono 16-bit FLAC, up to 3.25 seconds, with level adjustment, release fades and loop points. Original violin labels place middle C at C4, the other four at C3. Spectral checks informed the octave mapping. The sampler follows Glide, crossfades loops, selects layers by Strike and alternates available takes.
 
-### Cordas e sopros da VSCO
-
-As gravações são notas sustentadas da [VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/), disponibilizadas sob CC0 por Versilian Studios. Créditos a Sam Gossner, Simon Dalzell / Ivy Audio e Elan Hickler. [Revisão usada](https://github.com/sgossner/VSCO-2-CE/tree/52ceb8232052f43e60090dbdccc6eff7d0252ac2) e [lista de arquivos e identificadores de origem](../assets/banks/sources.json).
-
-O banco VSCO contém 129 recortes de até 3,25 segundos, convertidos para mono e FLAC 16 bits, com nível ajustado, fade final e pontos de repetição. As notas originais de violino usam C4 para o dó central. Nos outros quatro conjuntos, C3 representa o mesmo som. A medição espectral confirmou a diferença de oitava. Cada banco guarda a afinação estimada, a camada dinâmica e os limites de loop. O sampler interpola a leitura ao longo do Glide, mistura o fim e início do loop, seleciona a camada pelo Strike e alterna tomadas disponíveis.
-
-| Voz | Referência | Arquivos | Alturas | Ataque mediano | Erro inicial | Erro ajustado |
+| Voice | Source | Files | Pitches | Median attack | Initial error | Adjusted error |
 |---|---|---:|---:|---:|---:|---:|
-| cello | naipe de violoncelos | 27 | 13 | 270 ms | 0,4202 | 0,4194 |
-| violin | violino solo | 30 | 15 | 225 ms | 0,5123 | 0,4647 |
-| flute | flauta sem vibrato | 19 | 10 | 70 ms | 0,2414 | 0,1834 |
-| reed | clarinete | 33 | 11 | 100 ms | 0,6126 | 0,3724 |
-| brass | trompete | 20 | 10 | 50 ms | 0,4497 | 0,2493 |
+| cello | cello section | 27 | 13 | 270 ms | 0.4202 | 0.4194 |
+| violin | solo violin | 30 | 15 | 225 ms | 0.5123 | 0.4647 |
+| flute | flute without vibrato | 19 | 10 | 70 ms | 0.2414 | 0.1834 |
+| reed | clarinet | 33 | 11 | 100 ms | 0.6126 | 0.3724 |
+| brass | trumpet | 20 | 10 | 50 ms | 0.4497 | 0.2493 |
 
-As [medidas](../assets/profiles/) usam uma janela RMS de 10 ms para estimar ataque e cinco janelas espectrais de até 320 ms para procurar a fundamental e integrar 16 parciais. Na síntese, o ataque é adaptado à duração e à intensidade. As proporções harmônicas são interpoladas por nota e camada.
+The [profiles](../assets/profiles/) estimate attack with a 10 ms RMS window. Five spectral windows of up to 320 ms estimate fundamental and 16 partials. Interpolation uses pitch and velocity. In [internal validation](validation.json), each test pitch and its layers were held out together. Error is mean Euclidean distance between normalized partial amplitudes. Lower is better. The cello change was small. These results describe the local spectrum, with no independent perceptual test or hardware measurement.
 
-Na [avaliação interna](validation.json), todas as camadas de uma altura foram temporariamente retiradas a cada previsão. Comparamos a distância euclidiana média entre amplitudes normalizadas de 16 parciais da referência e as previstas com e sem ajuste. Menor é melhor. O resultado mede o formato espectral. A diferença no violoncelo foi mínima. Essa validação orientou o ajuste de interpolação e não é um ensaio independente nem uma medida de semelhança perceptual. Não mede a resposta tátil, latência, presets do [Equator2](https://roli.com/us/product/equator2) ou sensores ROLI.
-
-## Reproduzir ou sintetizar
+## Playback
 
 ~~~sh
-python compose.py --audition reed --out output/clarinete --mp3
-python compose.py --audition reed --bank reed --out output/gravado --mp3
+python compose.py --audition reed --out output/synthetic --mp3
+python compose.py --audition reed --bank reed --out output/recorded --mp3
 ~~~
 
-Use tone sem bank para a síntese com ajuste automático das oito vozes. Use `"profile":null` para desligar o ajuste. Para mesclar, use por exemplo `"tone":"flute","bank":"flute","sampleMix":0.65`. Perfis personalizados podem ser aplicados por caminho JSON.
+The eight measured voices automatically use profiles when synthesized. Set `"profile":null` to bypass them. For a blend use `"tone":"flute","bank":"flute","sampleMix":0.65`. A profile can also be a JSON path. Use a separate track for each bank.
 
-## Medir um preset externo autorizado
+## Measure an authorized instrument
 
-Use apenas gravações e instrumentos cuja licença permita criar bancos. Para o Equator2, use a [comparação de uma execução musical](roli.md) sem extração de notas.
+Use only material authorized for creating banks. For a licensed external preset such as Equator2, prefer [performance comparison](roli.md) without extracting notes.
 
-1. Use previews/calibracao.mid ou gere o mesmo MIDI com `python compose.py --probe --out output/teste`.
-2. Abra em uma pista MPE com o preset desejado. Escolha som tonal sustentado e seco, sem arpejador, delay, reverberação ou compressor de saída. O teste contém quatro alturas, dois ataques, duas pressões e duas posições verticais. São 32 notas isoladas de dois segundos a cada três segundos.
-3. Exporte o WAV desde o tempo zero até 96 segundos, sem cortar o silêncio inicial e sem saturação. Mantenha 60 BPM. O instrumento precisa permitir esse uso das gravações.
-4. Execute os comandos abaixo. O primeiro cria o banco e os recortes. O segundo usa a grade de quatro combinações Press × Slide de cada camada, com interpolação durante a nota.
+1. Run `python compose.py --probe --out output/probe` or use previews/calibracao.mid in the checkout.
+2. Load one MPE instrument. Use a dry, sustained tone without arpeggiator, delay, reverb or compression. The grid plays four pitches, two strikes, two pressure values and two vertical positions, giving 32 notes of two seconds spaced three seconds apart.
+3. Export a 96-second WAV at 60 BPM from zero. Preserve initial silence and avoid clipping.
+4. Create the bank and audition its four Press by Slide values per layer.
 
 ~~~sh
-python compose.py --learn-probe meu-preset.wav --out output/banco
-python compose.py --audition silk --bank output/banco.json --out output/escuta --mp3
+python compose.py --learn-probe authorized.wav --out output/bank
+python compose.py --audition silk --bank output/bank.json --out output/audition --mp3
 ~~~
 
-Este teste usa Lift fixo e Glide neutro. A reprodução posterior aplica afinação e soltura locais. A sequência mede o som do preset. A curva de força física exigiria ensaios de pressão e velocidade conhecidos em cada teclado. O processo de leitura foi verificado com áudio sintético.
+Lift is fixed and Glide is neutral during measurement. Subsequent playback applies local pitch and release. The reader has been tested with synthetic signals. Sensor calibration would require known physical pressure and velocity measurements.
 
-## Usar outras notas isoladas
+## Isolated notes
 
-Nomeie WAV, FLAC ou AIFF usando a nota real, como C4.wav e A4_forte.wav. A varredura cria um mapa com caminhos absolutos. Ajuste as camadas manualmente por low e high de 0 a 1. Acrescente loop em segundos e gain quando necessário. Arquivos sem loop terminam ao chegar ao fim da amostra. Não use faixas musicais inteiras.
+Name WAV, FLAC or AIFF files by pitch, such as C4.wav and A4_loud.wav. Scan isolated notes only. Set low and high layer limits from 0 to 1, optional loop times in seconds and gain. Nonlooped samples stop at their end.
 
 ~~~sh
-python compose.py --make-bank minhas-notas --out output/local
-python compose.py --calibrate output/local.json --out output/perfil
-python compose.py --audition flute --profile output/perfil.json --out output/ajuste --mp3
+python compose.py --make-bank my-notes --out output/local
+python compose.py --calibrate output/local.json --out output/profile
+python compose.py --audition flute --profile output/profile.json --out output/adjusted --mp3
 ~~~
 
-O perfil personalizado agrega camadas por altura para representar o espectro médio. Para sintonia por camada use os bancos de reprodução. Um caminho de banco ou perfil no JSON é resolvido em relação à partitura. Os arquivos de uma amostra são relativos ao manifesto do banco.
+Custom profiles average spectra by pitch. Use banks for layer-specific playback. Bank and profile paths resolve relative to the native Seaboard score. Sample paths resolve relative to the bank manifest. Scanned local manifests can contain absolute paths. Keep them private.

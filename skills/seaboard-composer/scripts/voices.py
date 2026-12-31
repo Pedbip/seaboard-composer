@@ -1,10 +1,10 @@
 """Original voices and optional local multisamples. No Equator assets required."""
 
 import json
-import expression
 from functools import lru_cache
 from pathlib import Path
 
+import expression
 import numpy as np
 import soundfile as sf
 from scipy import signal

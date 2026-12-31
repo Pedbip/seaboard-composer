@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seaboard Composer • Estúdio de toque</title>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seaboard Composer • Touch studio</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101315;color:#f2f2ef;font:16px/1.45 system-ui,sans-serif;--a:#8ee7d6;--muted:#a2afb4;color-scheme:dark}
 main{max-width:1100px;margin:auto;padding:36px 28px 60px}header,.line,.settings,.tools,.controls{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -22,47 +22,57 @@ p{color:#bac5c9;font-size:14px;margin-top:14px}section{margin-top:32px}.listen{d
 audio[hidden]{display:none} #gestos .clip{margin-top:14px} #jumpAB{gap:6px} #jumpAB button{font-size:13px;padding:8px 10px}
 </style>
 <main>
-<header><div><div class="tag">Estúdio de toque &nbsp; / &nbsp; 1.3</div><h1>Seaboard Composer</h1></div><div class="tools"><a href="#catalog">Catálogo ↓</a><button id="demo" class="primary">▶ &nbsp; Maré de vidro</button></div></header>
-<div class="settings"><label>Modelo<select id="model"></select></label><label>Timbre<select id="sound"></select></label><label>Oitava<select id="oct"></select></label></div>
-<div class="deck"><div class="line"><span class="tag" id="info"></span><output id="read">Toque para começar</output></div>
-<div id="board" aria-label="Superfície de toque polifônica"></div>
+<header><div><div class="tag">Touch studio &nbsp; / &nbsp; 2.0</div><h1>Seaboard Composer</h1></div><div class="tools"><a href="#catalog">Catalog ↓</a><button id="demo" class="primary">▶ &nbsp; Glass Tide</button></div></header>
+<div class="settings"><label>Model<select id="model"></select></label><label>Voice<select id="sound"></select></label><label>Octave<select id="oct"></select></label></div>
+<div class="deck"><div class="line"><span class="tag" id="info"></span><output id="read">Touch to begin</output></div>
+<div id="board" aria-label="Polyphonic touch surface"></div>
 <div class="controls">
 <label>Strike<input type="range" id="strike" value="73"></label><label>Press<input type="range" id="press" value="55"></label>
 <label>Glide<input type="range" id="glide" value="100"></label><label id="slideBox">Slide<input type="range" id="slide" value="100"></label><label>Lift<input type="range" id="lift" value="45"></label>
 </div>
-<details id="atm"><summary>Airwave · seis dimensões de ar</summary>
+<details id="atm"><summary>Airwave · six dimensions of air</summary>
 <div class="controls" id="airKnobs"></div>
-<small>Os gestos são gravados nos controles da mão direita e no Grasp combinado. Toque enquanto ajusta os controles. O áudio completo usa as curvas na renderização em Python.</small></details>
-<div class="tools"><button id="rec">● &nbsp; Gravar</button><button id="clear">Limpar</button><small id="count">0 notas</small><button id="save" disabled>Baixar JSON ↓</button></div>
+<small>Adjust these controls as you play. The recorder writes right-hand motion and combined Grasp. Render the saved JSON in Python for full modulation.</small></details>
+<div class="tools"><button id="rec">● &nbsp; Record</button><button id="clear">Clear</button><small id="count">0 notes</small><button id="save" disabled>Save JSON ↓</button></div>
 </div>
-<p>Arraste na horizontal para mudar a altura e na vertical para abrir o timbre. Use vários dedos para tocar acordes. A pressão vem da caneta ou do toque quando disponível. Com o mouse, use o controle Press. O GRAND tem quatro dimensões e dispensa o Slide.</p>
-<section><div class="line"><h2 id="title">Ouvir o timbre</h2><span class="tag">Renderização em Python</span></div>
-<div class="listen"><div class="clip"><b>Síntese local</b><audio id="synth" controls preload="metadata"></audio></div>
-<div class="clip" id="bankBox"><b>Gravação • VSCO 2 CE</b><audio id="bank" controls preload="metadata"></audio></div></div>
-<p>Os exemplos usam a mesma frase com dois dedos em direções opostas. Para comparar síntese e gravações, escolha violino, violoncelo, flauta, clarinete, trompete, sax tenor, guitarra archtop ou baixo elétrico. A superfície acima usa uma síntese leve do navegador. Exporte a gravação para ouvir a versão completa no Composer.</p></section>
+<p>Drag sideways to bend pitch and vertically to change tone. Use several fingers for chords. A pressure-sensitive pen or touchscreen controls Press. With a mouse, use the slider. GRAND has four dimensions and omits Slide.</p>
+<section><div class="line"><h2 id="title">Listen</h2><span class="tag">Rendered in Python</span></div>
+<div class="listen"><div class="clip"><b>Local synthesis</b><audio id="synth" controls preload="metadata"></audio></div>
+<div class="clip" id="bankBox"><b>Recording • VSCO 2 CE</b><audio id="bank" controls preload="metadata"></audio></div></div>
+<p>Compare the same two finger gestures on each voice. Eight acoustic instruments have a recorded bank alongside the synthesis. The live keys use a simpler browser synth. Save JSON and render it with Python for the full sound.</p></section>
+<section id="harmony">
+<div class="line"><h2>Chord explorer</h2><span class="tag">Root position · C4</span></div>
+<div class="clip"><div class="tools"><label>Quality <select id="quality"></select></label>
+<button id="playChord" class="primary">Play chord</button><button id="stepChord">Arpeggiate</button></div>
+<b id="chordNotes"></b><small id="chordInfo"></small></div>
+<p>Choose a voice above. This independent preview uses C4 and a major scale for the two scale-relative options. Check the physical range of your chosen keyboard before writing these notes into a score.</p>
+</section>
+<section><div class="line"><h2>Lantern Harbor</h2><span class="tag">Nine Composer libraries</span></div>
+<div class="clip"><audio controls id="harbor" preload="metadata" src="data:audio/mpeg;base64,__HARBOR__"></audio>
+<small>The Seaboard opens over handpan, LIVEN and a Stylophone synth pulse. Omnichord and body percussion enter at 0:02, Chiptune and Kaossilator at 0:05. Theremin takes the melody at 0:10 and the stylus answers.</small></div></section>
 <section id="gestos">
-<div class="line"><h2>O mesmo toque, dois timbres</h2><span class="tag">23 notas · 26 s · −18 LUFS</span></div>
-<p>Alterne entre A e B no mesmo instante da execução. Os dois áudios usam a mesma partitura MPE, com síntese local. Escolha um trecho para começar.</p>
+<div class="line"><h2>One performance, two responses</h2><span class="tag">23 notes · 26 s · −18 LUFS</span></div>
+<p>Switch A and B at the same point in the performance. Both versions use the same MPE score and local synthesis. Select a chapter to start.</p>
 <div class="clip">
-<div class="tools" id="switchAB"><button id="before" aria-pressed="false">A · Clássico</button><button class="primary" id="after" aria-pressed="true">B · Expressivo</button></div>
-<audio id="oldTake" controls hidden aria-label="Versão clássica" preload="metadata" src="data:audio/mpeg;base64,__BEFORE__"></audio>
-<audio id="newTake" controls aria-label="Versão expressiva" preload="metadata" src="data:audio/mpeg;base64,__AFTER__"></audio>
+<div class="tools" id="switchAB"><button id="before" aria-pressed="false">A · Classic</button><button class="primary" id="after" aria-pressed="true">B · Expressive</button></div>
+<audio id="oldTake" controls hidden aria-label="Classic version" preload="metadata" src="data:audio/mpeg;base64,__BEFORE__"></audio>
+<audio id="newTake" controls aria-label="Expressive version" preload="metadata" src="data:audio/mpeg;base64,__AFTER__"></audio>
 <div class="tools" id="jumpAB"></div>
-<small>As descrições das demonstrações do <a href="https://www.youtube.com/watch?v=jktUwzxoXaI">BLOCK M</a> e do <a href="https://www.youtube.com/watch?v=mPeWdxrCsLg&amp;t=300s">RISE 2</a> orientaram os gestos. Os sons e a execução foram criados no Composer.</small>
+<small>Descriptions of the <a href="https://www.youtube.com/watch?v=jktUwzxoXaI">BLOCK M</a> and <a href="https://www.youtube.com/watch?v=mPeWdxrCsLg&amp;t=300s">RISE 2</a> demos informed these gestures. Composer generated the performance and sounds.</small>
 </div></section>
-<section><div class="line"><h2>Correntes de ar</h2><span class="tag">Airwave + BLOCKS + GRAND</span></div>
-<div class="clip" id="airClip"><audio id="airDemo" controls preload="metadata" src="data:audio/mpeg;base64,__AIRMP3__"></audio><small>Seaboard M duplo com gestos de ar, arpejo em duas camadas, bateria de Lightpad e mudança de banco no GRAND.</small></div></section>
-<section id="catalog"><div class="line"><h2>Catálogo Seaboard</h2><span class="tag" id="total"></span></div>
-<p>Filtre por teclado, recurso ou acessório. A indicação “Gestos” identifica controles com equivalentes no Composer. Itens físicos e produtos externos dependem de equipamento ou licença. Os pacotes de som aparecem para consulta.</p>
-<div class="settings"><label>Buscar<input id="search" type="search" placeholder="Airwave, pedal, Equator2…"></label><label>Grupo<select id="group"><option value="">Todos os grupos</option></select></label><label>Compatibilidade<select id="compat"><option value="">Todos os teclados</option></select></label></div>
-<div id="results"></div></section><footer>Projeto independente • Arquivo offline • <a href="https://roli.com/us/manuals/dashboard">Manual da ROLI</a> · <a href="https://versilian-studios.com/vsco-community/">VSCO 2 CE</a> · <a href="https://github.com/sgossner/VCSL">VCSL</a> · <a href="https://github.com/sfzinstruments/karoryfer.shinyguitar">Shinyguitar</a> · <a href="https://github.com/sfzinstruments/karoryfer.growlybass">Growlybass</a> · Amostras CC0</footer>
+<section><div class="line"><h2>Air Currents</h2><span class="tag">Airwave + BLOCKS + GRAND</span></div>
+<div class="clip" id="airClip"><audio id="airDemo" controls preload="metadata" src="data:audio/mpeg;base64,__AIRMP3__"></audio><small>Two Seaboard M modules, Airwave curves, a two-layer arpeggio, Lightpad drums and GRAND bank changes.</small></div></section>
+<section id="catalog"><div class="line"><h2>Seaboard catalog</h2><span class="tag" id="total"></span></div>
+<p>Filter by keyboard, feature or accessory. Gestures have local controls. Hardware and external products may require a device or license. Sound packs are listed for reference only.</p>
+<div class="settings"><label>Search<input id="search" type="search" placeholder="Airwave, pedal, Equator2…"></label><label>Group<select id="group"><option value="">All groups</option></select></label><label>Compatibility<select id="compat"><option value="">All keyboards</option></select></label></div>
+<div id="results"></div></section><footer>Independent project • Offline guide • <a href="https://roli.com/us/manuals/dashboard">ROLI manual</a> · <a href="https://versilian-studios.com/vsco-community/">VSCO 2 CE</a> · <a href="https://github.com/sgossner/VCSL">VCSL</a> · <a href="https://github.com/sfzinstruments/karoryfer.shinyguitar">Shinyguitar</a> · <a href="https://github.com/sfzinstruments/karoryfer.growlybass">Growlybass</a> · CC0 recordings</footer>
 </main>
 <script>
 const models=__MODELS__,sounds=__SOUNDS__;
 const $=id=>document.getElementById(id), val=id=>Number($(id).value)/100;
 const catalog=__CATALOG__;
 const board=$('board'),model=$('model'),sound=$('sound'),oct=$('oct'),touch=new Map();
-const labels=['Cordas de seda','Violoncelo','Violino','Flauta','Clarinete','Trompete','Coro','Maré','Piano elétrico','Piano de feltro','Vidro','Kalimba','Dedilhado','Brasa','Subgrave','Teremim','Sax tenor','Guitarra archtop','Baixo elétrico','Acordeão'];
+const labels=['Silk strings','Cello','Violin','Flute','Clarinet','Trumpet','Choir','Tide','Electric piano','Felt piano','Glass','Kalimba','Pluck','Ember','Sub bass','Theremin','Tenor sax','Archtop guitar','Electric bass','Accordion'];
 const baseModels=Object.entries(models);
 for(const r of catalog){
  if(!r.rig||models[r.id])continue;
@@ -89,12 +99,41 @@ model.value='rise-2';
 for(let i=-4;i<=4;i++)oct.add(new Option((i>0?'+':'')+i,i));oct.value=0;
 let ctx,record=false,start=0,notes=[],cfg;
 const demo=new Audio('data:audio/mpeg;base64,__DEMO__');
-demo.onplay=()=>$('demo').textContent='Ⅱ  Pausar';
-demo.onpause=()=>$('demo').textContent='▶  Maré de vidro';
+demo.onplay=()=>$('demo').textContent='Ⅱ  Pause';
+demo.onpause=()=>$('demo').textContent='▶  Glass Tide';
 $('demo').onclick=()=>demo.paused?demo.play():demo.pause();
 const takes=[$('oldTake'),$('newTake')], selectors=[$('before'),$('after')];
 let activeTake=takes[1];
-const players=[$('synth'),$('bank'),demo,$('airDemo'),...takes];
+const players=[$('synth'),$('bank'),demo,$('airDemo'),$('harbor'),...takes];
+const chordMap=__CHORDS__,quality=$('quality');
+for(const key of Object.keys(chordMap))quality.add(new Option(key,key));
+quality.value='maj';
+quality.onchange=()=>{
+ const intervals=chordMap[quality.value];
+ $('chordNotes').textContent=intervals.map(i=>['C','Db','D','Eb','E','F','F#','G','Ab','A','Bb','B'][i%12]+(4+Math.floor(i/12))).join('  ·  ');
+ $('chordInfo').textContent='Semitones above C4   '+intervals.join(' / ');
+};
+quality.onchange();
+let chordBus;
+function playHarmony(step){
+ players.forEach(a=>a.pause());
+ ctx??=new AudioContext();ctx.resume();
+ const now=ctx.currentTime;
+ if(chordBus)chordBus.gain.setTargetAtTime(0,now,.01);
+ const bus=chordBus=ctx.createGain(),keys=chordMap[quality.value];
+ bus.connect(ctx.destination);bus.gain.value=.42/keys.length;
+ const weights=new Float32Array([0,...sounds[sound.value].partials]);
+ const wave=ctx.createPeriodicWave(new Float32Array(weights.length),weights);
+ keys.forEach((offset,i)=>{
+  const osc=ctx.createOscillator(),amp=ctx.createGain(),t=now+.01+step*i;
+  osc.setPeriodicWave(wave);osc.frequency.value=440*2**((offset-9)/12);
+  amp.gain.setValueAtTime(0,t);amp.gain.linearRampToValueAtTime(1,t+.025);
+  amp.gain.setTargetAtTime(0,t+(step ? .34 : .96),.12);
+  osc.connect(amp).connect(bus);osc.start(t);osc.stop(t+2);
+ });
+}
+$('playChord').onclick=()=>playHarmony(0);
+$('stepChord').onclick=()=>playHarmony(.23);
 selectors.forEach((button,i)=>button.onclick=()=>{
  if(activeTake===takes[i]) return;
  const point=activeTake.ended?0:activeTake.currentTime, playing=!activeTake.paused;
@@ -108,7 +147,7 @@ selectors.forEach((button,i)=>button.onclick=()=>{
  activeTake.currentTime=point;
  if(playing) activeTake.play();
 });
-['Ataque','Pulso','Cordas → metais','Pressão e glissando','Soltura','Piano elétrico'].forEach((label,i)=>{
+['Attack','Pulse','Strings to brass','Pressure and glide','Release','Electric piano'].forEach((label,i)=>{
  const jump=document.createElement('button');
  jump.textContent='0:'+String(i*4).padStart(2,'0')+' · '+label;
  jump.onclick=()=>{activeTake.currentTime=i*4; activeTake.play()};
@@ -124,7 +163,7 @@ function refresh(){
   if(num%12===0)k.innerHTML='<span>C'+(Math.floor(num/12)-1+Number(oct.value))+'</span>';
   board.append(k);
  }
- $('info').textContent=n+' teclas  /  '+(family==='grand'?'4D':'5D');
+ $('info').textContent=n+' keys  /  '+(family==='grand'?'4D':'5D');
  $('slideBox').hidden=family==='grand';
  $('atm').hidden=family==='grand';
  $('atm').open=model.value.includes('airwave');
@@ -132,7 +171,7 @@ function refresh(){
  $('title').textContent=sound.selectedOptions[0].text;
  $('synth').src='data:audio/mpeg;base64,'+sample.demo;
  $('bankBox').hidden=!sample.bank;
- $('bankBox').querySelector('b').textContent='Gravação • '+({tenor:'VCSL',archtop:'Shinyguitar',jbass:'Growlybass'}[sound.value]||'VSCO 2 CE');
+ $('bankBox').querySelector('b').textContent='Recording • '+({tenor:'VCSL',archtop:'Shinyguitar',jbass:'Growlybass'}[sound.value]||'VSCO 2 CE');
  $('bank').pause();
  if(sample.bank)$('bank').src='data:audio/mpeg;base64,'+sample.bank;
  for(const opt of oct.options)opt.disabled=left+12*Number(opt.value)<0||left+n+12*Number(opt.value)>128;
@@ -164,7 +203,7 @@ function move(e,first=false){
  r.dot.style.left=q.x*100+'%';r.dot.style.top=q.y*100+'%';
  const ms=first?0:performance.now()-r.at;
  if(!r.points.length||ms>r.points.at(-1)[0])r.points.push([ms,bend,q.a,q.s]);
- $('read').textContent=(r.p+12*Number(oct.value)+bend).toFixed(2)+' MIDI  ·  Press '+q.a.toFixed(2)+'  ·  '+touch.size+(touch.size===1?' toque':' toques');
+ $('read').textContent=(r.p+12*Number(oct.value)+bend).toFixed(2)+' MIDI  ·  Press '+q.a.toFixed(2)+'  ·  '+touch.size+(touch.size===1?' touch':' touches');
 }
 board.onpointermove=e=>move(e);
 function finish(id){
@@ -178,12 +217,12 @@ function finish(id){
   if(models[cfg.model][3]!=='grand')n.slide=lane(3);
   notes.push(n);
  }
- $('read').textContent=touch.size?touch.size+(touch.size===1?' toque':' toques'):'Pronto';update();
+ $('read').textContent=touch.size?touch.size+(touch.size===1?' touch':' touches'):'Ready';update();
 }
 board.onpointerup=board.onpointercancel=board.onlostpointercapture=e=>finish(e.pointerId);
 function update(){
- $('count').textContent=notes.length+(notes.length===1?' nota':' notas');$('save').disabled=!notes.length||record;
- $('rec').classList.toggle('active',record);$('rec').textContent=record?'■  Parar':(notes.length?'●  Nova gravação':'●  Gravar');
+ $('count').textContent=notes.length+(notes.length===1?' note':' notes');$('save').disabled=!notes.length||record;
+ $('rec').classList.toggle('active',record);$('rec').textContent=record?'■  Stop':(notes.length?'●  New take':'●  Record');
  for(const el of [model,sound,oct,$('clear')])el.disabled=record||touch.size>0;
 }
 board.addEventListener('pointerdown',update);
@@ -202,7 +241,7 @@ $('rec').onclick=()=>{
 $('clear').onclick=()=>{notes=[];update()};
 $('save').onclick=()=>{
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...cfg,notes},null,2)],{type:'application/json'}));
- a.download='toque-seaboard.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ a.download='seaboard-touch.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 };
 const filter=$('group'),compat=$('compat'),search=$('search'),list=$('results');
 for(const group of new Set(catalog.map(r=>r.group)))filter.add(new Option(group,group));
@@ -214,17 +253,17 @@ function display(){
   if(filter.value&&r.group!==filter.value||compat.value&&!r.models.includes(compat.value)||!tidy([r.id,r.name,r.group,r.detail,r.mode].join(' ')).includes(q))continue;
   const row=document.createElement('article'),name=document.createElement('div'),title=document.createElement('b'),info=document.createElement('small'),detail=document.createElement('p'),src=document.createElement('a'),right=document.createElement('div');
   title.textContent=r.name;info.textContent=r.group+' · '+r.mode;name.append(title,info);
-  detail.textContent=r.detail+' ';src.textContent='Fonte ↗';src.href=r.source;src.rel='noopener noreferrer';src.target='_blank';detail.append(src);
+  detail.textContent=r.detail+' ';src.textContent='Source ↗';src.href=r.source;src.rel='noopener noreferrer';src.target='_blank';detail.append(src);
   const id=document.createElement('small');id.textContent=r.id;detail.append(id);
   if(r.rig){
-   const choose=document.createElement('button');choose.textContent='Tocar ↑';
-   choose.onclick=()=>{if(record||touch.size){choose.textContent='Pare a gravação';return}model.value=r.id;model.onchange();model.scrollIntoView({behavior:'smooth'});};
+   const choose=document.createElement('button');choose.textContent='Play ↑';
+   choose.onclick=()=>{if(record||touch.size){choose.textContent='Stop recording';return}model.value=r.id;model.onchange();model.scrollIntoView({behavior:'smooth'});};
    right.append(choose);
   }
   row.append(name,detail,right);list.append(row);
  }
- $('total').textContent=list.children.length+' de '+catalog.length+' itens';
- if(!list.children.length)list.textContent='Nenhum resultado com estes filtros.';
+ $('total').textContent=list.children.length+' of '+catalog.length+' items';
+ if(!list.children.length)list.textContent='No matches for these filters.';
 }
 search.oninput=filter.onchange=compat.onchange=display;display();
 </script></html>

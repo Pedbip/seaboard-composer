@@ -10,6 +10,7 @@ import soundfile as sf
 
 root = Path(__file__).resolve().parent
 sys.path.insert(0, str(root / "skills/seaboard-composer/scripts"))
+from gear import CHORDS
 from seaboard import MODELS, PATCHES, audition, compile_score, render
 
 
@@ -48,6 +49,11 @@ template = (root / "player.html.in").read_text(encoding="utf-8")
     )
     .replace("__BEFORE__", encode((root / "previews/gestos-antes.mp3").read_bytes()))
     .replace("__AFTER__", encode((root / "previews/gestos-depois.mp3").read_bytes()))
+    .replace("__HARBOR__", encode((root / "previews/harbor.mp3").read_bytes()))
+    .replace(
+        "__CHORDS__",
+        json.dumps(CHORDS | {"triad": CHORDS["maj"], "seventh": CHORDS["maj7"]}),
+    )
     .replace("__MODELS__", json.dumps(MODELS))
     .replace("__SOUNDS__", json.dumps(sounds))
     .replace("__DEMO__", encode((root / "previews/mare.mp3").read_bytes())),

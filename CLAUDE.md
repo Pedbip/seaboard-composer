@@ -1,3 +1,3 @@
 # Seaboard Composer
 
-Read skills/seaboard-composer/SKILL.md and its references when editing the renderer, composing or discussing controls. Maintain source inside skills/seaboard-composer. Use python setup.py --test and choose a fresh output prefix for each render. Keep user recordings outside the package. Rebuild the offline guide with the project interpreter and build_catalog.py after changing the sound engine.
+Follow [the project guide](AGENTS.md) and [the skill](skills/seaboard-composer/SKILL.md). For multiple Composer libraries, use [the ensemble guide](skills/seaboard-composer/references/ensemble.md) and run python compose.py --companions before rendering.

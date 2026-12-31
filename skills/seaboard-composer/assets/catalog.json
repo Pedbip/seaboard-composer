@@ -1,166 +1,166 @@
 [
   {
     "id": "block",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard BLOCK",
     "models": [
       "block"
     ],
-    "detail": "24 teclas, 5D, fitas, oitavas, Glide Lock, USB e Bluetooth MIDI, DNA para BLOCKS.",
+    "detail": "24 keywaves, five dimensions, ribbons, octaves, Glide Lock, USB, Bluetooth MIDI and BLOCKS DNA connectors.",
     "source": "https://roli.com/blog/watch-blocks-and-roli-studio-in-action",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block"
   },
   {
     "id": "block-m",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard BLOCK M · Seaboard M",
     "models": [
       "block-m"
     ],
-    "detail": "24 teclas, 5D, até quatro unidades, USB-C, MIDI Bluetooth, TRS de 2,5 mm e botão lateral de preset ou modo MIDI.",
+    "detail": "24 keywaves, 5D, up to four units, USB-C, Bluetooth MIDI, 2.5 mm TRS and a side button for presets or MIDI modes.",
     "source": "https://roli.com/us/experience/seaboard-m",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m"
   },
   {
     "id": "rise-25",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard RISE 25",
     "models": [
       "rise-25"
     ],
-    "detail": "25 teclas, 5D, dois modos de faders, XY, preset, oitava e um pedal. USB e Bluetooth MIDI.",
+    "detail": "25 keys, 5D, two fader modes, XY, presets, octaves, one pedal, USB and Bluetooth MIDI.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-25"
   },
   {
     "id": "rise-49",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard RISE 49",
     "models": [
       "rise-49"
     ],
-    "detail": "49 teclas, 5D, dois modos de faders, XY, preset, oitava e um pedal. USB e Bluetooth MIDI.",
+    "detail": "49 keys, 5D, two fader modes, XY, presets, octaves, one pedal, USB and Bluetooth MIDI.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-49"
   },
   {
     "id": "rise-2",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard RISE 2 · Seaboard 2",
     "models": [
       "rise-2"
     ],
-    "detail": "49 teclas Keywave2 com guias táteis, 5D, XY, três faders, preset, oitava, pedal, MIDI Bluetooth, USB-C e TRS de 3,5 mm.",
+    "detail": "49 Keywave2 keys with tactile guides, 5D, XY, three faders, preset, octave, pedal, Bluetooth MIDI, USB-C and 3.5 mm TRS.",
     "source": "https://roli.com/us/manuals/seaboard-2",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-2"
   },
   {
     "id": "grand-studio",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard GRAND Studio",
     "models": [
       "grand-studio"
     ],
-    "detail": "37 teclas, 4D sem Slide, SoundDial, 2 entradas de pedal e USB. Áudio do equipamento depende da geração e do sistema embarcado.",
+    "detail": "37 keys, 4D without Slide, SoundDial, two pedal inputs and USB. Onboard audio depends on revision.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "grand-studio"
   },
   {
     "id": "grand-stage",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard GRAND Stage",
     "models": [
       "grand-stage"
     ],
-    "detail": "61 teclas, 4D sem Slide, SoundDial, 3 entradas de pedal e USB. Áudio do equipamento depende da geração e do sistema embarcado.",
+    "detail": "61 keys, 4D without Slide, SoundDial, three pedal inputs and USB. Onboard audio depends on revision.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "grand-stage"
   },
   {
     "id": "grand-lfe",
-    "group": "Teclado",
+    "group": "Keyboard",
     "name": "Seaboard GRAND Limited First Edition",
     "models": [
       "grand-lfe"
     ],
-    "detail": "88 teclas, 4D sem Slide, SoundDial, 3 entradas de pedal e USB. Áudio do equipamento depende da geração e do sistema embarcado.",
+    "detail": "88 keys, 4D without Slide, SoundDial, three pedal inputs and USB. Onboard audio depends on revision.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "grand-lfe"
   },
   {
     "id": "block-studio",
-    "group": "Edição",
+    "group": "Edition",
     "name": "Seaboard BLOCK Studio Edition",
     "models": [
       "block"
     ],
-    "detail": "Mesma superfície do BLOCK, pacote de software ROLI Studio.",
+    "detail": "Same BLOCK surface with a ROLI Studio software bundle.",
     "source": "https://roli.com/blog/watch-blocks-and-roli-studio-in-action",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block",
     "units": 1,
     "gear": []
   },
   {
     "id": "rise-2-blue",
-    "group": "Edição",
+    "group": "Edition",
     "name": "Seaboard RISE 2 Platinum Blue",
     "models": [
       "rise-2"
     ],
-    "detail": "Acabamento azul metálico. Usa o perfil RISE 2.",
+    "detail": "Metallic blue finish with the RISE 2 profile.",
     "source": "https://roli.com/blog/seaboard-rise-2-the-seaboard-i-d-always-dreamed-of-making",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-2",
     "units": 1,
     "gear": []
   },
   {
     "id": "rise-2-black",
-    "group": "Edição",
+    "group": "Edition",
     "name": "Seaboard RISE 2 Ebony Black",
     "models": [
       "rise-2"
     ],
-    "detail": "Acabamento preto. Usa o perfil RISE 2.",
+    "detail": "Black finish with the RISE 2 profile.",
     "source": "https://roli.com/blog/seaboard-rise-2-keyboard-is-back-in-black",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-2",
     "units": 1,
     "gear": []
   },
   {
     "id": "seaboard-m-refurbished",
-    "group": "Edição",
+    "group": "Edition",
     "name": "Seaboard M Refurbished",
     "models": [
       "block-m"
     ],
-    "detail": "Opção recondicionada com a mesma superfície.",
+    "detail": "Refurbished unit with the same M surface.",
     "source": "https://roli.com/us/product/seaboard-m-refurbished",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m",
     "units": 1,
     "gear": []
   },
   {
     "id": "seaboard-2-refurbished",
-    "group": "Edição",
+    "group": "Edition",
     "name": "Seaboard 2 Refurbished",
     "models": [
       "rise-2"
     ],
-    "detail": "Opção recondicionada com a mesma superfície.",
+    "detail": "Refurbished unit with the same Seaboard 2 surface.",
     "source": "https://roli.com/us/product/seaboard-2-refurbished",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-2",
     "units": 1,
     "gear": []
@@ -172,9 +172,9 @@
     "models": [
       "block-m"
     ],
-    "detail": "48 teclas. Dois módulos unidos pelos conectores DNA.",
+    "detail": "48 keys across two modules linked through DNA connectors.",
     "source": "https://roli.com/us/product/seaboard-m-x2-bundle",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m",
     "units": 2,
     "gear": []
@@ -186,9 +186,9 @@
     "models": [
       "block-m"
     ],
-    "detail": "24 teclas. Seis gestos no ar e pedal pelo Airwave.",
+    "detail": "24 keys. Six air gestures and pedal input via Airwave.",
     "source": "https://roli.com/us/product/seaboard-m-airwave-bundle",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m",
     "units": 1,
     "gear": [
@@ -202,9 +202,9 @@
     "models": [
       "block-m"
     ],
-    "detail": "48 teclas. Seis gestos no ar e pedal pelo Airwave.",
+    "detail": "48 keys. Six air gestures and pedal input via Airwave.",
     "source": "https://roli.com/us/product/seaboard-m-x2-airwave-bundle",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m",
     "units": 2,
     "gear": [
@@ -218,9 +218,9 @@
     "models": [
       "rise-2"
     ],
-    "detail": "49 teclas. Seis gestos no ar e pedal pelo Airwave.",
+    "detail": "49 keys. Six air gestures and pedal input via Airwave.",
     "source": "https://roli.com/us/product/seaboard-2-airwave-bundle",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "rise-2",
     "units": 1,
     "gear": [
@@ -234,9 +234,9 @@
     "models": [
       "block"
     ],
-    "detail": "Seaboard BLOCK, Lightpad M e Loop Block. O conteúdo de software depende da edição.",
+    "detail": "Seaboard BLOCK, Lightpad M and Loop Block. Included software depends on edition.",
     "source": "https://roli.com/blog/soundhive-sessions-erin-barra",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block",
     "units": 1,
     "gear": [
@@ -251,9 +251,9 @@
     "models": [
       "block"
     ],
-    "detail": "Seaboard BLOCK, Lightpad M e Loop Block. O conteúdo de software depende da edição.",
+    "detail": "Seaboard BLOCK, Lightpad M and Loop Block with Studio software.",
     "source": "https://roli.com/blog/watch-blocks-and-roli-studio-in-action",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block",
     "units": 1,
     "gear": [
@@ -268,9 +268,9 @@
     "models": [
       "block"
     ],
-    "detail": "Seaboard BLOCK, Lightpad M e Loop Block. O conteúdo de software depende da edição.",
+    "detail": "Seaboard BLOCK, Lightpad M and Loop Block in the GarageBand edition.",
     "source": "https://roli.com/blog/best-of-roli-creators",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block",
     "units": 1,
     "gear": [
@@ -280,35 +280,35 @@
   },
   {
     "id": "seaboard-m-x3",
-    "group": "Montagem",
+    "group": "Configuration",
     "name": "Seaboard M ×3",
     "models": [
       "block-m"
     ],
-    "detail": "72 teclas por ligação DNA. Configuração modular montada pelo músico.",
+    "detail": "72 keys across three DNA-linked modules.",
     "source": "https://roli.com/us/experience/seaboard-m",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m",
     "units": 3,
     "gear": []
   },
   {
     "id": "seaboard-m-x4",
-    "group": "Montagem",
+    "group": "Configuration",
     "name": "Seaboard M ×4",
     "models": [
       "block-m"
     ],
-    "detail": "96 teclas por ligação DNA. Configuração modular montada pelo músico.",
+    "detail": "96 keys across four DNA-linked modules.",
     "source": "https://roli.com/us/experience/seaboard-m",
-    "mode": "Perfil",
+    "mode": "Profile",
     "rig": "block-m",
     "units": 4,
     "gear": []
   },
   {
     "id": "airwave",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "ROLI Airwave for Creators",
     "models": [
       "block",
@@ -317,93 +317,93 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "Air Raise, Tilt, Flex, Glide, Slide e Grasp. A entrada air gera CC21–31. Não há captura de câmera no Composer.",
+    "detail": "Raise, Tilt, Flex, Glide, Slide and Grasp. Write air curves for CC21–31. Camera tracking is external.",
     "source": "https://roli.com/us/manuals/airwave",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "touch-block",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "Touch Block",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Sensibilidade das cinco dimensões, Glide Lock e atalhos de toque. Use touch, sensitivity e glideLock.",
+    "detail": "Use touch, sensitivity and glideLock to set response and playing mode.",
     "source": "https://roli.com/us/manuals/piano-m",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "loop-block",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "Loop Block",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Transporte, gravação e repetição no aplicativo. loop repete um trecho e quantize ajusta os ataques. A captura MIDI está em --record.",
+    "detail": "Use loop and quantize to repeat a passage and align attacks. Record MIDI with --record.",
     "source": "https://roli.com/us/manuals/piano-m",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "live-block",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "Live Block",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Escala, acordes, arpejo e mudança de timbres por scale, chords, arp e sounds.",
+    "detail": "Set scale, chords, arp and sounds to change key, harmony, pattern and timbre.",
     "source": "https://roli.com/us/manuals/piano-m",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "lightpad",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "Lightpad Block",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Grade multitoque. lightpad mapeia posições para notas ou bateria. A matriz de LEDs e os programas do dispositivo são externos.",
+    "detail": "Map a 4 by 4 grid to notes or drums with lightpad. LED programs remain external.",
     "source": "https://roli.com/us/manuals/piano-m",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "lightpad-m",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "Lightpad Block M",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Grade multitoque. lightpad mapeia posições para notas ou bateria. A matriz de LEDs e os programas do dispositivo são externos.",
+    "detail": "Use lightpad for notes and drums. Program LEDs on the device.",
     "source": "https://roli.com/us/manuals/piano-m",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "lightpad-studio",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "Lightpad Block Studio Edition",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Grade multitoque. lightpad mapeia posições para notas ou bateria. A matriz de LEDs e os programas do dispositivo são externos.",
+    "detail": "Use lightpad for notes and drums. Studio software is external.",
     "source": "https://roli.com/blog/watch-blocks-and-roli-studio-in-action",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "piano-m",
-    "group": "Controlador",
+    "group": "Controller",
     "name": "ROLI Piano M · LUMI Keys · LUMI Keys Studio Edition",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Teclado complementar iluminado para o ecossistema DNA. Pode ser gravado por MIDI. O painel de LEDs depende do dispositivo.",
+    "detail": "Illuminated DNA keyboard. Record its MIDI separately. Lighting depends on the device.",
     "source": "https://roli.com/us/manuals/piano-m",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "sustain",
@@ -419,14 +419,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Pedal direto nos RISE e GRAND. No M, use a entrada do Airwave. No BLOCK original use CC64 externo. O adaptador acompanha o pedal.",
+    "detail": "RISE and GRAND accept pedal input. For M use Airwave, for original BLOCK send external CC64.",
     "source": "https://roli.com/us/product/sustain-pedal",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "expression",
     "group": "Pedal",
-    "name": "Pedal de expressão contínuo",
+    "name": "Continuous expression pedal",
     "models": [
       "rise-25",
       "rise-49",
@@ -435,14 +435,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Atribua pedal a CC11 ou a outro número em ccMap. A polaridade pode ser invertida.",
+    "detail": "Map to CC11 or another CC with ccMap. Invert the polarity with inverted.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000027002-equator-using-pedals-with-the-seaboard-rise-grand",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "switch",
     "group": "Pedal",
-    "name": "Pedal interruptor e footswitch",
+    "name": "Switch pedal and footswitch",
     "models": [
       "rise-25",
       "rise-49",
@@ -451,14 +451,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Sustain, sostenuto e soft em CC64, 66 e 67. Outros CC dependem do receptor.",
+    "detail": "Sustain, sostenuto and soft pedals use CC64, CC66 and CC67. Other CCs depend on the receiver.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "airwave-pedal",
     "group": "Pedal",
-    "name": "Airwave Pedal e adaptador de sustain",
+    "name": "Airwave pedal and sustain adapter",
     "models": [
       "block",
       "block-m",
@@ -466,194 +466,194 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "A entrada do Airwave chega ao host por USB MIDI. Use airPedal na partitura.",
+    "detail": "USB MIDI carries pedal messages. Use airPedal in a score.",
     "source": "https://roli.com/us/manuals/airwave",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "soft-case",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Seaboard 2 Soft Case",
     "models": [
       "rise-2",
       "rise-49"
     ],
-    "detail": "Bolsa acolchoada para 49 teclas. Verifique medidas no RISE original.",
+    "detail": "Padded case for 49 keys. Check dimensions for the original RISE.",
     "source": "https://roli.com/us/product/seaboard-2-soft-case",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "rise49-case",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "RISE 49 Soft Case",
     "models": [
       "rise-49"
     ],
-    "detail": "Bolsa histórica para o RISE 49.",
+    "detail": "Legacy case for RISE 49.",
     "source": "https://www.gear4music.com/Recording-and-Computers/ROLI-RISE-49-Soft-Case/2ZEV",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "flip-case",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Flip Case for RISE 25",
     "models": [
       "rise-25"
     ],
-    "detail": "Capa dobrável que também funciona como apoio de tablet ou partitura.",
+    "detail": "Folding case doubles as a tablet or sheet music stand.",
     "source": "https://www.zzounds.com/item--ROIFC",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-m-original",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Seaboard M Snapcase",
     "models": [
       "block-m"
     ],
-    "detail": "Capa magnética preta de uma unidade.",
+    "detail": "Original black magnetic case for one module.",
     "source": "https://roli.com/us/product/seaboard-m-snapcase",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-m-blue",
-    "group": "Acessório",
-    "name": "Snapcase M · azul",
+    "group": "Accessory",
+    "name": "Snapcase M · blue",
     "models": [
       "block-m"
     ],
-    "detail": "Capa magnética compartilhada com Piano M, com suporte para dispositivo.",
+    "detail": "Magnetic case shared with Piano M, with device stand.",
     "source": "https://roli.com/us/product/snapcase-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-m-green",
-    "group": "Acessório",
-    "name": "Snapcase M · verde",
+    "group": "Accessory",
+    "name": "Snapcase M · green",
     "models": [
       "block-m"
     ],
-    "detail": "Capa magnética compartilhada com Piano M, com suporte para dispositivo.",
+    "detail": "Magnetic case shared with Piano M, with device stand.",
     "source": "https://roli.com/us/product/snapcase-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-m-ivory",
-    "group": "Acessório",
-    "name": "Snapcase M · marfim",
+    "group": "Accessory",
+    "name": "Snapcase M · ivory",
     "models": [
       "block-m"
     ],
-    "detail": "Capa magnética compartilhada com Piano M, com suporte para dispositivo.",
+    "detail": "Magnetic case shared with Piano M, with device stand.",
     "source": "https://roli.com/us/product/snapcase-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-m-yellow",
-    "group": "Acessório",
-    "name": "Snapcase M · amarela",
+    "group": "Accessory",
+    "name": "Snapcase M · yellow",
     "models": [
       "block-m"
     ],
-    "detail": "Capa magnética compartilhada com Piano M, com suporte para dispositivo.",
+    "detail": "Magnetic case shared with Piano M, with device stand.",
     "source": "https://roli.com/us/product/snapcase-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-36",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Snapcase 3/6",
     "models": [
       "block"
     ],
-    "detail": "Capa histórica para a configuração modular BLOCK.",
+    "detail": "Legacy case for modular BLOCK configurations.",
     "source": "https://www.gear4music.com/us/en/PA-DJ-and-Lighting/ROLI-Snapcase-3-6/2ZET",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "snapcase-38",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Snapcase 3/8",
     "models": [
       "block"
     ],
-    "detail": "Capa do conjunto Seaboard BLOCK, Lightpad M e Loop Block.",
+    "detail": "Case for a Seaboard BLOCK, Lightpad M and Loop Block.",
     "source": "https://www.bhphotovideo.com/c/product/1394218-REG/roli_rol_001833_songmaker_kit.html",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "grand-studio-case",
-    "group": "Acessório",
-    "name": "Estojo Seaboard GRAND Studio",
+    "group": "Accessory",
+    "name": "Seaboard GRAND Studio case",
     "models": [
       "grand-studio"
     ],
-    "detail": "Estojo de armazenamento próprio do modelo. Não é um flight case.",
+    "detail": "Storage case for this model. Use a dedicated flight case for touring.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "grand-stage-case",
-    "group": "Acessório",
-    "name": "Estojo Seaboard GRAND Stage",
+    "group": "Accessory",
+    "name": "Seaboard GRAND Stage case",
     "models": [
       "grand-stage"
     ],
-    "detail": "Estojo de armazenamento próprio do modelo. Não é um flight case.",
+    "detail": "Storage case for this model. Use a dedicated flight case for touring.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "grand-lfe-case",
-    "group": "Acessório",
-    "name": "Estojo Seaboard GRAND Limited First Edition",
+    "group": "Accessory",
+    "name": "Seaboard GRAND Limited First Edition case",
     "models": [
       "grand-lfe"
     ],
-    "detail": "Estojo de armazenamento próprio do modelo. Não é um flight case.",
+    "detail": "Storage case for this model. Use a dedicated flight case for touring.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "grand-stand",
-    "group": "Acessório",
-    "name": "Suporte GRAND Limited First Edition",
+    "group": "Accessory",
+    "name": "GRAND Limited First Edition stand",
     "models": [
       "grand-lfe"
     ],
-    "detail": "Pedestal do modelo de 88 teclas.",
+    "detail": "Stand for the 88-key model.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "grand-power",
-    "group": "Acessório",
-    "name": "Fonte externa GRAND",
+    "group": "Accessory",
+    "name": "GRAND external power supply",
     "models": [
       "grand-studio",
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Alimentação externa e conexão USB-B. Consulte a especificação exata da unidade.",
+    "detail": "External power and USB-B. Check your unit specifications.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "grand-audio",
-    "group": "Acessório",
-    "name": "Saída balanceada, volume e fones GRAND",
+    "group": "Accessory",
+    "name": "GRAND balanced output, volume and headphones",
     "models": [
       "grand-studio",
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Saída estéreo e monitoração nos modelos com motor embarcado ativo. A disponibilidade depende da revisão.",
+    "detail": "Stereo and monitoring outputs depend on the onboard engine and hardware revision.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "airwave-bag",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Airwave Soft Case",
     "models": [
       "block",
@@ -662,71 +662,71 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "Estojo para o módulo Airwave.",
+    "detail": "Protects the Airwave module.",
     "source": "https://roli.com/us/product/airwave-soft-case",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "airwave-mag",
-    "group": "Acessório",
+    "group": "Accessory",
     "name": "Airwave USB-C Magnetic Adaptor",
     "models": [
       "block-m"
     ],
-    "detail": "Adaptador das portas frontais do Airwave. RISE e BLOCK original se conectam diretamente ao computador.",
+    "detail": "Front Airwave adapter. RISE and the original BLOCK connect directly to the computer.",
     "source": "https://roli.com/us/product/airwave-usb-c-mag-adaptor",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "trs25",
-    "group": "Conexão",
-    "name": "Adaptador MIDI TRS 2,5 mm → DIN",
+    "group": "Connection",
+    "name": "2.5 mm TRS MIDI to DIN adapter",
     "models": [
       "block-m"
     ],
-    "detail": "Saída de MIDI do Seaboard M.",
+    "detail": "Seaboard M MIDI output.",
     "source": "https://roli.com/us/product/seaboard-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "trs35",
-    "group": "Conexão",
-    "name": "Adaptador MIDI TRS 3,5 mm → DIN",
+    "group": "Connection",
+    "name": "3.5 mm TRS MIDI to DIN adapter",
     "models": [
       "rise-2"
     ],
-    "detail": "Saída de MIDI do Seaboard 2.",
+    "detail": "Seaboard 2 MIDI output.",
     "source": "https://roli.com/us/product/seaboard-2",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "dna",
-    "group": "Conexão",
+    "group": "Connection",
     "name": "BLOCKS DNA",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Conectores magnéticos laterais para módulos e controles. Em M, até quatro teclados.",
+    "detail": "Side connectors for modules and controllers. Up to four M keyboards.",
     "source": "https://roli.com/us/experience/seaboard-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "usb-c",
-    "group": "Conexão",
-    "name": "Cabo USB-C para USB-A",
+    "group": "Connection",
+    "name": "USB-C to USB-A cable",
     "models": [
       "block",
       "block-m",
       "rise-2"
     ],
-    "detail": "MIDI USB e carga. Confira o formato da porta do computador.",
+    "detail": "USB MIDI and charging. Match the host connector.",
     "source": "https://roli.com/us/product/seaboard-m",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "usb-midi",
-    "group": "Conexão",
+    "group": "Connection",
     "name": "USB MIDI",
     "models": [
       "block",
@@ -738,13 +738,13 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Use --ports, --record e --play com o dispositivo reconhecido pelo sistema.",
+    "detail": "Use --ports, --record and --play after the system recognizes the device.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "ble",
-    "group": "Conexão",
+    "group": "Connection",
     "name": "Bluetooth MIDI",
     "models": [
       "block",
@@ -753,14 +753,14 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "Pareamento pelo sistema ou software compatível. A disponibilidade varia por plataforma.",
+    "detail": "Pair through the operating system or compatible software. Support varies by platform.",
     "source": "https://roli.com/us/product/seaboard-2",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "airwave-hub",
-    "group": "Conexão",
-    "name": "Airwave Hub, cabos USB-C e fonte",
+    "group": "Connection",
+    "name": "Airwave Hub, USB-C cables and power supply",
     "models": [
       "block",
       "block-m",
@@ -768,14 +768,14 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "USB-C, interface de áudio para fones, conexão magnética frontal e alimentação do conjunto.",
+    "detail": "USB-C, headphone interface, magnetic front connector and power.",
     "source": "https://roli.com/us/manuals/airwave",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "ios",
-    "group": "Conexão",
-    "name": "Adaptador Lightning para câmera",
+    "group": "Connection",
+    "name": "Lightning camera adapter",
     "models": [
       "block",
       "block-m",
@@ -786,14 +786,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Ponte USB MIDI para equipamentos iOS com Lightning.",
+    "detail": "USB MIDI bridge for iOS devices with Lightning.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000019147-ios-playing-the-seaboard-with-the-iphone-ipad-s-lightning-connector",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "cv",
-    "group": "Conexão",
-    "name": "Conversão MIDI para CV",
+    "group": "Connection",
+    "name": "MIDI to CV converter",
     "models": [
       "block",
       "block-m",
@@ -804,9 +804,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Interface externa para sintetizadores modulares. Configure o pitch bend e os canais no receptor.",
+    "detail": "External modular synth interface. Match channels and pitch bend range.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000019145-connecting-the-seaboard-or-lightpad-to-a-modular-synth",
-    "mode": "Físico"
+    "mode": "Physical"
   },
   {
     "id": "connect",
@@ -822,9 +822,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Instalador e gerenciador de licenças.",
+    "detail": "Installer and license manager.",
     "source": "https://roli.com/us/download-roli-connect",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "dashboard",
@@ -840,9 +840,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Editor do hardware. O JSON representa parâmetros de expressão e de roteamento.",
+    "detail": "Hardware editor. Composer stores corresponding expression and routing settings in JSON.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "studio",
@@ -858,9 +858,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Pacote de Player e Drums. Acompanha o M em ofertas atuais.",
+    "detail": "Player and Drums software bundle. Contents depend on the offer.",
     "source": "https://roli.com/us/product/roli-studio",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "player",
@@ -876,9 +876,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Smart Chords, baixo opcional, vozes adaptativas, arpejo de até três camadas e efeitos. O Composer implementa versões próprias.",
+    "detail": "Composer provides independent chord, bass, adaptive inversion, three-layer arpeggio and effects controls.",
     "source": "https://roli.com/us/product/roli-studio",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "drums",
@@ -894,9 +894,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Plug-in de bateria MPE. O modo drums do Composer oferece percussão própria sem copiar os kits.",
+    "detail": "MPE drum plugin. The local drum grid uses original percussion synthesis.",
     "source": "https://roli.com/us/product/roli-studio",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "equator2",
@@ -912,9 +912,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Instrumento externo para receber o MIDI expressivo. Necessita instalação e licença correspondentes.",
+    "detail": "External expressive instrument. Requires its own installation and license.",
     "source": "https://roli.com/us/product/equator2",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "cypher2",
@@ -930,9 +930,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Instrumento externo para receber o MIDI expressivo. Necessita instalação e licença correspondentes.",
+    "detail": "External expressive instrument. Requires its own installation and license.",
     "source": "https://roli.com/us/product/cypher2",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "strobe2",
@@ -948,9 +948,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Instrumento externo para receber o MIDI expressivo. Necessita instalação e licença correspondentes.",
+    "detail": "External expressive instrument. Requires its own installation and license.",
     "source": "https://roli.com/us/product/strobe2",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "equator",
@@ -966,9 +966,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Família original de síntese e reprodução expressiva.",
+    "detail": "Original expressive synthesis and playback family.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "equator-embedded",
@@ -979,9 +979,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Motor interno do GRAND em versões compatíveis.",
+    "detail": "Internal engine for compatible GRAND revisions.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "synth-squad",
@@ -992,9 +992,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Configuração histórica com quatro bancos A a D de 12 posições. soundDial seleciona slots no Composer.",
+    "detail": "Four historic banks A to D with twelve slots each. Use soundDial for local assignments.",
     "source": "https://www.allfordj.ru/upload/iblock/46d/rukovodstvo_polzovatelya_roli_grand_stage.pdf#page=4",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "airwave-player",
@@ -1007,9 +1007,9 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "Instrumentos e interpretação dos gestos de ar pelo aplicativo.",
+    "detail": "External app for interpreting hand movements and playing software instruments.",
     "source": "https://roli.com/us/manuals/airwave",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "airwave-control",
@@ -1022,9 +1022,9 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "Driver de câmera, roteamento e MIDI Learn das dimensões de ar.",
+    "detail": "Camera driver, routing and MIDI Learn for air gestures.",
     "source": "https://roli.com/us/manuals/airwave",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "seaboard-5d",
@@ -1040,9 +1040,9 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Aplicativo móvel histórico para superfície expressiva. Disponibilidade depende da plataforma.",
+    "detail": "Legacy expressive mobile surface. Availability varies by platform.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000019147-ios-playing-the-seaboard-with-the-iphone-ipad-s-lightning-connector",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "noise",
@@ -1052,9 +1052,9 @@
       "block",
       "block-m"
     ],
-    "detail": "Aplicativo histórico para loops, escalas e performance com BLOCKS.",
+    "detail": "Legacy looping, scale and performance app for BLOCKS.",
     "source": "https://support.roli.com/en/support/solutions/folders/36000093670",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "littlefoot",
@@ -1064,9 +1064,9 @@
       "block",
       "block-m"
     ],
-    "detail": "Programação do Lightpad e de controles. O Composer usa mapas de grade e MIDI.",
+    "detail": "Lightpad and controller programming language. Composer uses grid and MIDI mappings.",
     "source": "https://roli.com/blog/lightpad-block-littlefoot",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.expressivevirtuoso",
@@ -1084,7 +1084,7 @@
     ],
     "detail": "Equator2 · MPE · ROLI Studio",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.choralensembles",
@@ -1102,7 +1102,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.granularfoley",
@@ -1120,7 +1120,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.contemporarycinema",
@@ -1138,7 +1138,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.cinematicexpanse",
@@ -1156,7 +1156,7 @@
     ],
     "detail": "MPE · ROLI Studio · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.syntheticresistance",
@@ -1174,7 +1174,7 @@
     ],
     "detail": "ROLI Studio · MPE · Standard · Strobe2",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.motiondance",
@@ -1192,7 +1192,7 @@
     ],
     "detail": "ROLI Studio · Equator · MPE",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.lofihiphop",
@@ -1210,7 +1210,7 @@
     ],
     "detail": "ROLI Studio · Equator2 · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.dystopianfuture",
@@ -1228,7 +1228,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.modernpop",
@@ -1246,7 +1246,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.analogfilmscore",
@@ -1264,7 +1264,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator2 · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.technomorphingsequences",
@@ -1282,7 +1282,7 @@
     ],
     "detail": "ROLI Studio · Standard · MPE · Cypher2",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.deephouse",
@@ -1300,7 +1300,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.orchestralensembles",
@@ -1318,7 +1318,7 @@
     ],
     "detail": "Equator2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.trapbasses",
@@ -1336,7 +1336,7 @@
     ],
     "detail": "Strobe2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.oscar",
@@ -1354,7 +1354,7 @@
     ],
     "detail": "Equator2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.ethericpads",
@@ -1372,7 +1372,7 @@
     ],
     "detail": "Strobe2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.shadowcorrosion",
@@ -1390,7 +1390,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.dimensionart",
@@ -1408,7 +1408,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.ambientdarklight",
@@ -1426,7 +1426,7 @@
     ],
     "detail": "Equator2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.edmattack",
@@ -1444,7 +1444,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.chiptunebubblegum",
@@ -1462,7 +1462,7 @@
     ],
     "detail": "ROLI Studio · Equator2 · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.mightym5",
@@ -1480,7 +1480,7 @@
     ],
     "detail": "ROLI Studio · Equator2 · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.tangerinesequences",
@@ -1498,7 +1498,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.earthvoyager",
@@ -1516,7 +1516,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.stargazesynthwave",
@@ -1534,7 +1534,7 @@
     ],
     "detail": "ROLI Studio · Equator2 · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.allaboutthatbass",
@@ -1552,7 +1552,7 @@
     ],
     "detail": "Strobe2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.cinematicsynthesis",
@@ -1570,7 +1570,7 @@
     ],
     "detail": "Strobe2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.bassmutation",
@@ -1588,7 +1588,7 @@
     ],
     "detail": "Strobe2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.vividsequences",
@@ -1606,7 +1606,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.elementaledm",
@@ -1624,7 +1624,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.cinematicimpact",
@@ -1642,7 +1642,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.soundpacks.texturedwaves",
@@ -1660,7 +1660,7 @@
     ],
     "detail": "Cypher2 · ROLI Studio · MPE · Standard",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.urbanexpression",
@@ -1678,7 +1678,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.nostalgia",
@@ -1696,7 +1696,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.warpedexploration",
@@ -1714,7 +1714,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.popparty",
@@ -1732,7 +1732,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.maestro",
@@ -1750,7 +1750,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.hybridforms",
@@ -1768,7 +1768,7 @@
     ],
     "detail": "ROLI Studio · MPE · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "com.roli.collection.evolvingclassics",
@@ -1786,11 +1786,11 @@
     ],
     "detail": "ROLI Studio · MPE · Standard · Equator",
     "source": "https://roli.com/us/product/collection/create/sounds",
-    "mode": "Externo"
+    "mode": "External"
   },
   {
     "id": "strike",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Strike",
     "models": [
       "block",
@@ -1802,13 +1802,13 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Força inicial. Use strike de 0 a 1 para velocidade da nota e seleção de camada.",
+    "detail": "Attack strength. Set strike from 0 to 1 for initial velocity and sample layer.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "press",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Press",
     "models": [
       "block",
@@ -1820,14 +1820,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Pressão contínua ou curva por dedo, com pressão de canal ou polifônica.",
+    "detail": "Continuous per-finger pressure. Choose channel pressure or poly pressure outside MPE.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "glide",
-    "group": "Recurso",
-    "name": "Glide e vibrato",
+    "group": "Feature",
+    "name": "Glide and vibrato",
     "models": [
       "block",
       "block-m",
@@ -1838,13 +1838,13 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Deslocamento lateral em semitons. Vibrato com profundidade em cents, frequência e início.",
+    "detail": "Lateral pitch in semitones. Set vibrato depth in cents, frequency and onset.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "slide",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Slide",
     "models": [
       "block",
@@ -1853,13 +1853,13 @@
       "rise-49",
       "rise-2"
     ],
-    "detail": "Posição vertical em CC74, absoluta ou relativa. O GRAND não possui este eixo.",
+    "detail": "Vertical position on CC74, absolute or relative. Unavailable on GRAND.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "lift",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Lift",
     "models": [
       "block",
@@ -1871,14 +1871,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Velocidade de soltura no Note Off e duração da cauda de áudio.",
+    "detail": "Release velocity at Note Off affects the local release tail.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "ribbon",
-    "group": "Recurso",
-    "name": "Fitas superior e inferior",
+    "group": "Feature",
+    "name": "Upper and lower ribbons",
     "models": [
       "block",
       "block-m",
@@ -1889,13 +1889,13 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Glissando contínuo, cromático ou em notas naturais.",
+    "detail": "Continuous glissando, chromatic steps or natural notes.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000098219-types-of-glissando-possible-with-seaboards",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "semitone-legato",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Semitone Legato",
     "models": [
       "block",
@@ -1907,65 +1907,65 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Duas notas adjacentes fundidas pela pressão. O GRAND não permite separar os semitons adjacentes.",
+    "detail": "Pressure merges neighboring semitones. GRAND always merges them.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000027671-playing-adjacent-semitones-minor-seconds-",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "glide-lock",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Glide Lock",
     "models": [
       "block",
       "block-m"
     ],
-    "detail": "Portamento monofônico no modo glideLock.",
+    "detail": "Monophonic portamento with glideLock on BLOCK instruments.",
     "source": "https://support.roli.com/en/support/solutions/articles/36000061193-blocks-only-play-one-note-at-a-time",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "faders",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "Touch Faders",
     "models": [
       "rise-25",
       "rise-49",
       "rise-2"
     ],
-    "detail": "Expression controla Glide, Slide e Press. Em MIDI, use CC107, CC109 e CC111 ou remapeie.",
+    "detail": "Expression mode adjusts Glide, Slide and Press. MIDI defaults to CC107, CC109 and CC111.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "xy",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "XY Touchpad",
     "models": [
       "rise-25",
       "rise-49",
       "rise-2"
     ],
-    "detail": "CC113 e 114 para modulação global. Panorama e brilho na síntese local.",
+    "detail": "CC113 and CC114 for global pan and brightness in the local engine.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "sound-dial",
-    "group": "Recurso",
+    "group": "Feature",
     "name": "SoundDial",
     "models": [
       "grand-studio",
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Navegação de bancos por slot, troca de programa, oitava e escolha de voz local.",
+    "detail": "Navigate slots, program changes and local voices.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "mpe",
-    "group": "Recurso",
-    "name": "MPE e modos MIDI",
+    "group": "Feature",
+    "name": "MPE and MIDI modes",
     "models": [
       "block",
       "block-m",
@@ -1976,14 +1976,14 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Zonas inferior e superior, faixa de bend, single, multi, piano e prioridades de rastreamento.",
+    "detail": "Lower and upper zones, bend range, single, multi, piano and tracking priority.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "octave",
-    "group": "Recurso",
-    "name": "Oitava, transposição e programas",
+    "group": "Feature",
+    "name": "Octave, transpose and programs",
     "models": [
       "block",
       "block-m",
@@ -1994,19 +1994,19 @@
       "grand-stage",
       "grand-lfe"
     ],
-    "detail": "Atalhos do painel representados por octave, transpose e programs.",
+    "detail": "Use octave, transpose and programs for the panel shortcuts.",
     "source": "https://roli.com/us/manuals/dashboard",
-    "mode": "Gestos"
+    "mode": "Gestures"
   },
   {
     "id": "keywave2",
-    "group": "Recurso",
-    "name": "Keywave2 e Precision Frets",
+    "group": "Feature",
+    "name": "Keywave2 and Precision Frets",
     "models": [
       "rise-2"
     ],
-    "detail": "Guias táteis do Seaboard 2. A atração às notas no Composer é regulada pela sensibilidade do Glide.",
+    "detail": "Tactile guides on Seaboard 2. Adjust pitch attraction through Glide sensitivity.",
     "source": "https://roli.com/us/product/seaboard-2",
-    "mode": "Físico"
+    "mode": "Physical"
   }
 ]
