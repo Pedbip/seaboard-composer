@@ -74,5 +74,5 @@ def run(roots):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--composer-dir", action="append", type=Path, default=[])
+    parser.add_argument("--composer-dir", action="append", default=[])
     run(parser.parse_args().composer_dir)

@@ -51,10 +51,10 @@ def register(agent, user):
         if current == fingerprint(SOURCE):
             print("Skill already registered at", dest)
             return
-        if (
-            current
-            != "0a2fab59eeb8205e1a8fd1377e283fa5a103857dd6637c7c48ec23165df267cc"
-        ):
+        if current not in {
+            "0a2fab59eeb8205e1a8fd1377e283fa5a103857dd6637c7c48ec23165df267cc",  # 1.3.0
+            "4e1f7f6704d8dfdf862f228fe7777ccbf1fbc981767ded18cbbf813f1783dcb9",  # early 2.0 checkout
+        }:
             raise SystemExit(
                 f"Existing skill at {dest} differs from the stock release. Your files are unchanged."
             )
@@ -64,7 +64,7 @@ def register(agent, user):
             dirs_exist_ok=True,
             ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
         )
-        print("Updated stock 1.3.0 skill at", dest)
+        print("Updated stock skill at", dest)
         return
     shutil.copytree(SOURCE, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     print("Skill registered at", dest)

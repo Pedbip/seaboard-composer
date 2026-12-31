@@ -346,6 +346,52 @@ class Band(unittest.TestCase):
         self.assertNotIn("score", spec["parts"][0])
         self.assertEqual(synth["bars"][1][2][1], [65])
 
+    def test_guest_map(self):
+        from band import SYNTHS, arrangement, expand, synth_track
+
+        score = load_json(ROOT / "assets/crossing.json")
+        parts = expand(arrangement(score), OUT)
+        self.assertEqual(
+            [p["id"] for p in parts], ["seaboard", "hands", "synth-1", "synth-2"]
+        )
+        self.assertEqual(parts[1]["db"], -8)
+        self.assertEqual(parts[2]["double"], "hands")
+        self.assertEqual(parts[2]["triggerNote"], 40)
+        self.assertEqual(parts[3]["synth"]["voice"], "pluck")
+        for v in SYNTHS:
+            tr = synth_track({"bars": [[]], "sample": "bright-pink"}, {"voice": v})
+            self.assertEqual(tr["voice"], v)
+            self.assertEqual("sample" in tr, v == "cross")
+
+    def test_explicit_location(self):
+        import tempfile
+
+        from band import find
+
+        with tempfile.TemporaryDirectory() as d:
+            folder = Path(d) / "skills/stylophone-composer"
+            (folder / "scripts").mkdir(parents=True)
+            (folder / "SKILL.md").touch()
+            (folder / "scripts/stylo.py").touch()
+            self.assertEqual(find("stylophone", ["stylophone=" + d]), folder.resolve())
+            self.assertIsNone(find("stylophone", ["stylophone=" + d + "/bad"]))
+
+    def test_drum_trigger(self):
+        import tempfile
+
+        from band import double
+
+        with tempfile.TemporaryDirectory() as d:
+            file = Path(d) / "rhythm.mid"
+            midi = mido.MidiFile(ticks_per_beat=480)
+            tr = midi.add_track()
+            for key, t in [(36, 0), (42, 0), (38, 60)]:
+                tr.append(mido.Message("note_on", note=key, time=t))
+            midi.save(file)
+            events = double(file, 100, 4, "D2", 0.25)["bars"][0]
+            self.assertEqual([e[1] for e in events], [38, 38])
+            self.assertEqual([e[2] for e in events], [0.125, 0.25])
+
     def test_missing_or_ambiguous(self):
         from band import expand
 

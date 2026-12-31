@@ -87,6 +87,8 @@ The installer creates a local environment and registers project skills for both 
 
 [Listen to Lantern Harbor](https://raw.githubusercontent.com/Pedbip/seaboard-composer/main/previews/harbor.mp3) · [Edit the arrangement](skills/seaboard-composer/assets/harbor.json) · [Download the MIDI](https://raw.githubusercontent.com/Pedbip/seaboard-composer/main/previews/harbor.mid)
 
+[Stone Steps](https://raw.githubusercontent.com/Pedbip/seaboard-composer/main/previews/crossing.mp3) · [Hand percussion and two synth followers](skills/seaboard-composer/assets/crossing.json)
+
 The 23-second arrangement uses ten performances. The Seaboard melody opens above handpan, LIVEN and the Stylophone cross synth. Omnichord and body percussion enter on the second bar. Chiptune and Kaossilator answer from opposite sides of the mix. Theremin takes over in bar five and the stylus replies. Each part uses the corresponding library.
 
 ### Companion marketplaces
@@ -104,6 +106,8 @@ Install only the companions you plan to use. All nine are needed for the complet
 | [Pedbip/chiptune-composer](https://github.com/Pedbip/chiptune-composer) | pedbip-chiptune | 1.0.0 |
 | [Pedbip/handmusic-composer](https://github.com/Pedbip/handmusic-composer) | pedbip-handmusic | 2.0.0 |
 | [Pedbip/theremin-composer](https://github.com/Pedbip/theremin-composer) | pedbip-theremin | 1.0.0 |
+
+The original preview used the versions above. The nine-engine test also passed with Stylophone 1.2.0, Omnichord 4.2.0, Chiptune 1.1.0 and Kaossilator 1.5.0.
 
 For example, install the Stylophone partner with these Codex commands.
 
@@ -163,6 +167,19 @@ Each part passes a full native score to its companion. Its internal tracks can u
 - `double` on a Stylophone part reads the Note On events of an earlier part from any engine. It collapses simultaneous unisons, transfers MIDI pitch, velocity and attack position, and plays the real Bright Pink cross engine with a gate up to a quarter of a beat. An optional at adds a delay relative to the source. Bends and controller curves remain in the original part. Drum key numbers become pitches. Prefer a harmony pulse for tuned accompaniment to unpitched percussion.
 - For independent synth figures, author a native Stylophone score with `tracks` and `voice:"cross"`. Use a separate part for each independently mixed synth. The lead and cross share a library and have different playing rules.
 
+### Omnichord-style guest map
+
+Keep an ordinary Seaboard score at the root and add an ensemble object with one key per guest. Use `composer` for the engine ID, `gainDb` for the trim and `score` for its native music. Put Stylophone voices in `stylophone.tracks`. A track with `followPart` becomes a separate synth stem. Point it to `seaboard` or a guest ID. Omit bars for that follower. A fixed `triggerNote` turns a drum rhythm into a pitched line. Set `triggerGate` in beats, default 0.25. Coincident pitches collapse into one attack. Gates shorten before repeated notes. Keep written stylus bars on a separate track.
+
+See [Stone Steps](skills/seaboard-composer/assets/crossing.json) for a Seaboard keyboard with hand percussion triggering cross and the keyboard triggering pluck. This is a Seaboard-led arrangement. Omnichord harp bars belong inside a guest score. Use the corresponding native CLI when another instrument leads the session.
+
+~~~sh
+python compose.py --score skills/seaboard-composer/assets/crossing.json --out output/stone-steps --mp3 --stems
+python compose.py --companions --composer-dir stylophone=../stylophone-composer
+~~~
+
+Both --score and --ensemble accept an arrangement. The parts format accepts composer, gainDb and followPart as aliases for engine, db and double. For generated Stylophone parts use `"synth":{"voice":"pad","attack":0.3}` to choose a different sound. The seven synth choices are cross for bright modulated attacks, pad for a slow chord bed, sub for a low pulse, arp for cycling chord tones, pluck for short decays, saw for sustained edges and blip for sharp accents. Additional controls pass to Stylophone's native validator. Use one synth per part for independent timing and mix. Set part db to balance separately normalized voices. Do not nest a second ensemble inside a guest.
+
 ### Render and exchange
 
 ~~~sh
@@ -171,7 +188,7 @@ python compose.py --ensemble skills/seaboard-composer/assets/harbor.json --expor
 python compose.py --ensemble skills/seaboard-composer/assets/harbor.json --composer-dir ../instruments --out output/harbor --stems --mp3 --rate 48000
 ~~~
 
-Standalone skill users replace python compose.py with their interpreter and scripts/seaboard.py. The optional --composer-dir accepts a trusted skill folder, a repository or a directory of repositories. Repeat it for separate paths. Explicit locations take priority over sibling skills, personal skills and plugin caches. Use absolute paths for external sample resources. Scores cannot specify executable paths. Each companion runs in a separate process with the current Python interpreter, except Chiptune which uses Node on PATH. Install each selected engine's requirements. No automatic downloads occur. If an engine is missing, use --export-parts to save written and harmony-generated JSON for later. MIDI doubling requires a rendered source.
+Standalone skill users replace python compose.py with their interpreter and scripts/seaboard.py. Use --composer-dir NAME=PATH to pin one explicit installation without fallback. The optional unnamed --composer-dir accepts a trusted skill folder, a repository or a directory of repositories. Repeat it for separate paths. Explicit locations take priority over sibling skills, personal skills and plugin caches. Use absolute paths for external sample resources. Scores cannot specify executable paths. Each companion runs in a separate process with the current Python interpreter, except Chiptune which uses Node on PATH. Install each selected engine's requirements. No automatic downloads occur. If an engine is missing, use --export-parts to save written and harmony-generated JSON for later. MIDI doubling requires a rendered source.
 
 Use 1–64 parts. The optional lowercase id defaults to the engine ID. Repeat an engine with distinct IDs. Set score to an object or a JSON path relative to the conductor. Native scores inherit BPM. Explicit bpm and meter must agree. Set at as a nonnegative offset in beats, db from −90 to +18, pan from −1 to 1. Meter counts quarter notes and controls generated bars and the master signature. Set matching pattern lengths and meter in native scores. Global tuning, swing and arrangement edits remain explicit in the individual parts.
 

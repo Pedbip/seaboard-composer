@@ -1,0 +1,17 @@
+{
+  "title":"Stone Steps","bpm":108,"meter":4,
+  "model":"rise-2","tone":"velvet","notes":[
+    {"at":0,"note":"E4","dur":3.4,"chord":"m7","strike":0.6},
+    {"at":4,"note":"C4","dur":3.5,"chord":"maj7","strike":0.5}
+  ],
+  "ensemble":{
+    "hands":{"composer":"handmusic","gainDb":-8,"score":{
+      "body_only":true,"room":0,"tracks":[
+        {"name":"Hands","repeat":2,"bars":[[[0,"@palma"],[1.5,"@estalo"],[3,"@palma"]]]}
+      ]}}
+  },
+  "stylophone":{"output":"studio","echo":0,"tracks":[
+    {"voice":"cross","followPart":"hands","triggerNote":40,"triggerGate":0.21},
+    {"voice":"pluck","followPart":"seaboard","triggerGate":0.45}
+  ]}
+}

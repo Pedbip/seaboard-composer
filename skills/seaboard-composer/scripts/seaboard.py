@@ -165,6 +165,7 @@ def main():
         "learn-probe",
     ]:
         group.add_argument("--" + name, type=Path)
+    group.add_argument("--list-composers", dest="companions", action="store_true")
     group.add_argument("--catalog", nargs="?", const="", metavar="SEARCH")
     group.add_argument("--compare", type=Path, nargs=2, metavar=("REFERENCE", "LOCAL"))
     group.add_argument("--rig", metavar="PROFILE")
@@ -182,7 +183,7 @@ def main():
         p.add_argument("--" + opt, action="store_true")
     p.add_argument(
         "--composer-dir",
-        type=Path,
+        metavar="[NAME=]PATH",
         action="append",
         default=[],
         help="Trusted skill root, checkout or directory of composer repositories. Repeatable.",
@@ -193,6 +194,11 @@ def main():
         help="Expand ensemble JSON without rendering",
     )
     a = p.parse_args()
+    loaded = None
+    if a.score:
+        loaded = json.loads(a.score.read_text(encoding="utf-8-sig"))
+        if any(key in loaded for key in ("parts", "ensemble", "stylophone")):
+            a.ensemble = a.score
     if a.ensemble or a.companions:
         from band import dispatch
 
@@ -281,7 +287,11 @@ def main():
     else:
         source = a.score or ROOT / "assets" / "mare.json"
         base = source.resolve().parent
-        s = json.loads(source.read_text(encoding="utf-8-sig"))
+        s = (
+            loaded
+            if loaded is not None
+            else json.loads(source.read_text(encoding="utf-8-sig"))
+        )
         check(
             source.resolve() != (a.out.parent / (a.out.name + ".json")).resolve(),
             "Choose a new output prefix to preserve the score",

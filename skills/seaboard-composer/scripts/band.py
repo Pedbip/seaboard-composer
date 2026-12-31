@@ -27,8 +27,9 @@ TOOLS = {
     "theremin": "theremin.py",
     "kaossilator": "kaossilator.py",
     "chiptune": "chip.cjs",
+    "liven-ambient": "liven.py",
 }
-TOOLS["liven-ambient"] = "liven.py"
+SYNTHS = ("cross", "pad", "sub", "arp", "pluck", "saw", "blip")
 PPQ = 960
 
 
@@ -39,8 +40,30 @@ def find(engine, roots):
     codex = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex"))
     claude = Path(os.environ.get("CLAUDE_CONFIG_DIR", Path.home() / ".claude"))
 
+    explicit = {}
+    paths = []
+    for arg in roots:
+        key, sep, value = str(arg).partition("=")
+        if sep:
+            check(
+                key in TOOLS and key not in explicit and value,
+                "Use one NAME=PATH per composer",
+            )
+            explicit[key] = Path(value).expanduser()
+        else:
+            paths.append(Path(arg).expanduser())
+
     def locations():
-        for r in roots:
+        if engine in explicit:
+            path = explicit[engine]
+            yield from (
+                path,
+                path / "skills" / name,
+                path / name / "skills" / name,
+                path / name,
+            )
+            return
+        for r in paths:
             yield from (r, r / name, r / "skills" / name, r / name / "skills" / name)
         yield HERE.parent / name
         for home in [codex, claude, Path.home() / ".agents"]:
@@ -108,6 +131,78 @@ def progression(spec, engine, score, follow):
         )
 
 
+def arrangement(data):
+    """Allow a native Seaboard lead plus an Omnichord-style guest map."""
+    if "parts" in data:
+        return data
+    root = data.copy()
+    guests = root.pop("ensemble", {})
+    sty = root.pop("stylophone", None)
+    chart = root.pop("harmony", [])
+    meter = root.pop("meter", 4)
+    parts = []
+    if "tracks" in root or "notes" in root:
+        parts.append({"engine": "seaboard", "score": root})
+    check(isinstance(guests, dict), "ensemble must be a map of IDs to native parts")
+    for key, part in guests.items():
+        check(
+            not ({"id", "engine"} & set(part)),
+            "Use the guest key as ID and composer for its engine",
+        )
+        parts.append(
+            {
+                "id": key,
+                "engine": part.get("composer", key),
+                **{k: v for k, v in part.items() if k != "composer"},
+            }
+        )
+    if sty is not None:
+        remaining = []
+        for i, track in enumerate(sty.get("tracks", [])):
+            if "followPart" not in track:
+                remaining.append(track)
+                continue
+            sub = track.copy()
+            src = sub.pop("followPart")
+            opts = {k: sub.pop(k) for k in ("triggerNote", "triggerGate") if k in sub}
+            parts.append(
+                {
+                    "engine": "stylophone",
+                    "id": f"synth-{i + 1}",
+                    "double": src,
+                    "synth": sub,
+                    "score": {k: v for k, v in sty.items() if k != "tracks"},
+                    **opts,
+                }
+            )
+        if remaining or "tracks" not in sty:
+            parts.append(
+                {
+                    "engine": "stylophone",
+                    "score": dict(sty, tracks=remaining) if remaining else sty,
+                }
+            )
+    return {
+        "title": root.get("title", "Ensemble"),
+        "bpm": root.get("bpm", 84),
+        "meter": meter,
+        "harmony": chart,
+        "parts": parts,
+    }
+
+
+def synth_track(track, options):
+    check(
+        isinstance(options, dict) and "bars" not in options,
+        "Supply synth options without bars",
+    )
+    voice = options.get("voice", "cross")
+    check(voice in SYNTHS, "Choose a Stylophone synth voice")
+    if voice != "cross":
+        track.pop("sample", None)
+    return track | options
+
+
 def expand(spec, base):
     check(
         isinstance(spec, dict)
@@ -124,10 +219,31 @@ def expand(spec, base):
     meter = integer(spec.get("meter", 4), 1, 12)
     seen = set()
     result = []
-    for item in spec["parts"]:
+    for original in spec["parts"]:
+        item = original.copy()
+        for alias, key in [
+            ("composer", "engine"),
+            ("gainDb", "db"),
+            ("followPart", "double"),
+        ]:
+            if alias in item:
+                check(key not in item, f"Choose {alias} or {key}")
+                item[key] = item.pop(alias)
         check(
             set(item)
-            <= {"id", "engine", "score", "follow", "at", "db", "pan", "double"},
+            <= {
+                "id",
+                "engine",
+                "score",
+                "follow",
+                "at",
+                "db",
+                "pan",
+                "double",
+                "synth",
+                "triggerNote",
+                "triggerGate",
+            },
             "Unknown part setting",
         )
         engine = item["engine"]
@@ -178,8 +294,21 @@ def expand(spec, base):
         score["bpm"] = bpm
         if engine in ("stylophone", "omnichord"):
             score["meter"] = meter
+        if "synth" in item:
+            check(
+                engine == "stylophone" and ("double" in item or "follow" in item),
+                "Set synth on a Stylophone follower",
+            )
+        check(
+            not ({"triggerGate", "triggerNote"} & set(item)) or "double" in item,
+            "Trigger controls need a MIDI source",
+        )
         if "follow" in item:
             progression(spec, engine, score, item["follow"])
+            if engine == "stylophone":
+                score["tracks"][-1] = synth_track(
+                    score["tracks"][-1], item.pop("synth", {})
+                )
         if "double" in item:
             check(
                 engine == "stylophone"
@@ -247,21 +376,26 @@ def events(file, track, bpm):
             yield port, ticks / file.ticks_per_beat, msg
 
 
-def double(mid, bpm, meter):
+def double(mid, bpm, meter, trigger=None, gate=0.25):
     """Quantize note attacks to 1/960 beat and give each one a synth gate."""
+    check(1 / PPQ <= gate <= meter, "triggerGate must fit in a bar")
+    length = round(gate * PPQ)
+    fixed = note(trigger) if trigger is not None else None
     attacks = {}
     file = mido.MidiFile(mid)
     for track in file.tracks:
         for _, beat, msg in events(file, track, bpm):
             if msg.type == "note_on" and msg.velocity:
                 tick = round(beat * PPQ)
-                attacks.setdefault(msg.note, {})[tick] = msg.velocity
+                attacks.setdefault(msg.note if fixed is None else fixed, {})[tick] = (
+                    msg.velocity
+                )
     check(attacks, "No notes to double")
     lines = []
     for pitch, points in attacks.items():
         ticks = sorted(points)
-        for start, end in zip(ticks, ticks[1:] + [ticks[-1] + PPQ]):
-            lines.append((start, pitch, min(end - start, PPQ // 4), points[start]))
+        for start, end in zip(ticks, ticks[1:] + [ticks[-1] + length]):
+            lines.append((start, pitch, min(end - start, length), points[start]))
     bars = [
         [] for _ in range(math.ceil(max(t + d for t, _, d, _ in lines) / (meter * PPQ)))
     ]
@@ -320,7 +454,7 @@ def dispatch(a):
         not any((a.midi_only, a.model, a.bank, a.profile, a.tone)),
         "Set native options inside each ensemble part",
     )
-    spec = json.loads(a.ensemble.read_text(encoding="utf-8-sig"))
+    spec = arrangement(json.loads(a.ensemble.read_text(encoding="utf-8-sig")))
     parts = expand(spec, a.ensemble.resolve().parent)
     bpm = spec["bpm"]
     out = a.out.resolve()
@@ -367,7 +501,16 @@ def dispatch(a):
             if "double" in part:
                 src = part.pop("double")
                 part["score"]["tracks"] = [
-                    double(native[src], bpm, spec.get("meter", 4))
+                    synth_track(
+                        double(
+                            native[src],
+                            bpm,
+                            spec.get("meter", 4),
+                            part.pop("triggerNote", None),
+                            part.pop("triggerGate", 0.25),
+                        ),
+                        part.pop("synth", {}),
+                    )
                 ]
                 part["at"] = next(
                     p.get("at", 0) for p in parts if p["id"] == src
@@ -381,7 +524,7 @@ def dispatch(a):
             native[tag] = mid
             shutil.copyfile(mid, deliver / f"part-{tag}.mid")
             for f in work.glob("take-*.mid"):
-                shutil.copyfile(f, deliver / f"part-{tag}-port{f.name[5:]}")
+                shutil.copyfile(f, deliver / f"part-{tag}.port{f.name[5:]}")
             if (work / "take.tabs.txt").exists():
                 shutil.copyfile(
                     work / "take.tabs.txt", deliver / f"part-{tag}.tabs.txt"

@@ -24,6 +24,7 @@ For a duet, multiple libraries, rhythmic doubling or any Stylophone synth reques
 - Use Handpan for ringing field patterns, HandMusic for claps and footsteps, Chiptune for short pitched replies and Kaossilator for XY gestures. Keep their native event order and IDs.
 - Use Omnichord for strums and rhythm, LIVEN Ambient for slow layers, Theremin for connected melody and Seaboard for independent finger expression. Let one lead yield to another.
 - For a bass pulse, chord bed or root line write a harmony chart and a Stylophone part with follow set to pulse, chord or root. For any source's attacks add a separate Stylophone part with double set to the earlier part ID. This uses the installed cross synth. Use dedicated written tracks for independent stylus leads, other synths or custom sequences.
+- Use [Stone Steps](assets/crossing.json) to add an Omnichord-style ensemble map to a native Seaboard score. Set followPart to the source ID. For percussion set triggerNote and triggerGate explicitly. Choose cross, pad, sub, arp, pluck, saw or blip for the synth. Pin a specific companion with --composer-dir NAME=PATH.
 - Keep one fixed ensemble BPM and compatible meters. Match register and tuning in the native scores. Preserve the original conductor and the expanded take. If an engine is missing, locate the trusted checkout with --composer-dir or export editable written scores with --export-parts. Name any missing dependency. Do not silently substitute another instrument.
 
 ## Render and deliver
